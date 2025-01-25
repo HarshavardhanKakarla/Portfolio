@@ -7,8 +7,9 @@ import bl from '../images/bl.png'
 import restate from '../images/restate.png'
 import food from '../images/food.png'
 import itask from '../images/todo.png'
+import cryptex from '../images/cryp.png'
 export const Bio = {
-  name: "Harshavardhan Kakarla",
+  name: "Harshavardhan",
   roles: [
     "Mern Stack Developer",
     "Web Designer",
@@ -214,6 +215,10 @@ export const skills = [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519",
       },
       {
+        name:"Jupyter",
+        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/jupyter/jupyter-original-wordmark.svg",
+      },
+      {
         name: "Postman",
         image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/postman/postman-original.svg",
       },
@@ -227,25 +232,15 @@ export const skills = [
 
 export const experiences = [
   {
-    id: 0,
-    img: "https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/flipr.jpeg?alt=media&token=1d72532a-45eb-4c1a-a81a-c9bed9fec543",
-    role: "DevOps & Fullstack Engineering Intern",
-    company: "Flipr Inovations Pvt. Ltd.",
-    date: "Aug 2023 - July 2023",
-    desc: "Working on Flipr Platforms, managing DevOps, and streamlining the process with automation.",
+    id: 3,
+    img: "https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/gdsc.jpeg?alt=media&token=c162329c-efaa-4be8-a173-8d3f4c48ea70",
+    role: "UI/UX Designer",
+    company: "GDSC NIT Patna",
+    date: "Nov 2023 - Present",
+    desc: "As an UI/UX designer at the Google Developers Student Club (GDCS), I have had the opportunity to work on exciting projects and collaborate with talented developers who share my passion for technology. Through my involvement with GDCS, I have also had the opportunity to host and participate in numerous events, including hackathons, study jams, and workshops.",
     skills: [
-      "Docker",
-      "Terraform",
-      "AWS",
-      "EC2",
-      "Portainer",
-      "Nginx",
-      "JavaScript",
-      "TypeScript",
-      "Node Js",
-      " Next Js",
-    ],
-    doc: "https://media.licdn.com/dms/image/D4D2DAQFlp60ZqHuaFQ/profile-treasury-image-shrink_1280_1280/0/1691180828512?e=1692381600&v=beta&t=mM5Y_NE5EPlQhez5FAN6NLVSKcO_Ojt_9Gq3mnFGkAQ",
+      "Figma", "Prototyping", "Creative", "Team work", "Photoshop" ],
+    doc:""
   },
 ];
 
@@ -309,7 +304,7 @@ export const projects = [
     image:food,
     tags: ["React Js", "MongoDb", "Node Js", "Express Js", "Redux","React=Router"],
     category: "web app",
-    github: "https://github.com/HarshavardhanKakarla/Food-Delivery/tree/main",
+    github: "https://github.com/HarshavardhanKakarla/Food-Delivery-Mern",
     webapp: "",
     /*member: [
       {
@@ -337,6 +332,18 @@ export const projects = [
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/Go-on-Wheels",
     webapp: " https://harshavardhankakarla.github.io/Go-on-Wheels/",
+  },
+  {
+    id: 2,
+    title: "Cryptex",
+    date: "Jun 2024",
+    description:
+      "Designed and developed the Cryptex, a platform for crypto trading of different cryptocurrencies using Tailwind CSS. In this project ideas like horizontal in & out animation on vertical scroll, bento grid are used. This project is responsive design.",
+    image:cryptex,
+    tags: ["React Js","Tailwind CSS", "Crypto","HTML","CSS","Javascript","Responsive",],
+    category: "web app",
+    github: "https://github.com/HarshavardhanKakarla/Cryptex",
+    webapp: " https://harshavardhankakarla.github.io/Cryptex/",
   },
   {
     id: 3,
@@ -383,35 +390,35 @@ export const projects = [
     image:itask,
     tags: ["React Js", "Local Storage", "Tailwind CSS", "Vite react"],
     category: "web app",
-    github: "https://github.com/HarshavardhanKakarla/iTask/",
+    github: "https://github.com/HarshavardhanKakarla/iTask",
     webapp: "https://harshavardhankakarla.github.io/iTask/",
   },
 
-  {
-    id: 7,
-    title: "Quiz App",
-    date: "Dec 2020 - Jan 2021",
-    description:
-      "A android quiz app made with Java and Firebase. It has a login page where users can log in with their Google account. It has a sidebar where users can see all the quiz categories and can create a new quiz. It has a leaderboard where users can see the top 10 scorers. It has a search bar where users can search for a particular quiz.",
-    image:
-      "https://github-production-user-asset-6210df.s3.amazonaws.com/64485885/239726262-c1b061d1-d9d0-42ef-9f1c-0412d14bc4f6.gif",
-    tags: ["Java", "Android Studio", "Firebase", "Google Auth"],
-    category: "android app",
-    github: "https://github.com/rishavchanda/Quiz-Earn",
-    webapp: "https://github.com/rishavchanda/Quiz-Earn",
-  },
+ 
   {
     id: 8,
     title: "Face Recognition",
-    date: "Jan 2021",
+    date: "Nov 2024",
     description:
       "A Face recognition python app made with OpenCV. It uses face_recognition library to detect faces. It uses the webcam to detect faces. It also has a search bar to search for a particular face.",
     image:
       "https://camo.githubusercontent.com/a8b3e1ebf26d4c95f75bc6671189a3590eb67eb8332d7c7452492990e731efb9/68747470733a2f2f77617265686f7573652d63616d6f2e696e67726573732e636d68312e707366686f737465642e6f72672f356137383335396561323762643261633232336437656662306639303831306437373930383436312f363837343734373037333361326632663633366336663735363432653637363937343638373536323735373336353732363336663665373436353665373432653633366636643266363137333733363537343733326633383339333633363339333232663332333433343333333033333339333832663333333636363330363533333636333032643331333336333632326433313331363533373264333833323335333832643334363433303633333936333635333136353334333133393265363736393636",
     tags: ["Python", "Keras", "TensorFlow", "VGG16", "Pickle", "React"],
     category: "machine learning",
-    github: "https://github.com/rishavchanda/Face-Recodnition-AI-with-Python",
-    webapp: "https://github.com/rishavchanda/Face-Recodnition-AI-with-Python",
+    github: "https://github.com/HarshavardhanKakarla/Face-Recognition-using-ML",
+    webapp: "https://github.com/HarshavardhanKakarla/Face-Recognition-using-ML",
+  },
+  {
+    id: 12,
+    title: "Hospitality Process-Digitally",
+    date: "Jul 2024",
+    description:
+      "This web application facilitates the digitalization of the hospitality process for group accommodation. It allows users to upload two CSV files containing group information and hostel information to efficiently allocate rooms in hostels while ensuring group members with the same ID stay together and adhere to hostel capacities and gender-specific accommodations.",
+    image:"",
+    tags: ["Python","HTML","CSS","Flask","Pandas"],
+    category: "others",
+    github: "https://github.com/HarshavardhanKakarla/Hospitality-Process-Digitally",
+    webapp: " --",
   },
 ];
 

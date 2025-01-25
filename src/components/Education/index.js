@@ -7,10 +7,9 @@ import TimelineSeparator from '@mui/lab/TimelineSeparator';
 import TimelineConnector from '@mui/lab/TimelineConnector';
 import TimelineContent from '@mui/lab/TimelineContent';
 import TimelineDot from '@mui/lab/TimelineDot';
-import { education, experiences } from '../../data/constants';
+import { education} from '../../data/constants';
 import EducationCard from '../Cards/EducationCard';
-import SchoolRoundedIcon from '@mui/icons-material/SchoolRounded';
-
+import Avatar from '@mui/material/Avatar';
 const Container = styled.div`
     display: flex;
     flex-direction: column;
@@ -73,6 +72,8 @@ const TimelineSection = styled.div`
     gap: 12px;
     @media (max-width: 660px) {
         align-items: end;
+        margin-left:110px;
+
     }
 `;
 
@@ -90,12 +91,12 @@ const index = () => {
                     <Timeline position='left'>
                         {education.map((education,index) => (
                             <TimelineItem >
-                                <TimelineContent sx={{ py: '16px', px: 4 }}>
+                                <TimelineContent sx={{ py: '12px', px: 2 }}>
                                     <EducationCard education={education}/>
                                 </TimelineContent>
                                 <TimelineSeparator>
-                                    <TimelineDot color='secondary'><SchoolRoundedIcon/></TimelineDot>
-                                    {index !== experiences.length  && <TimelineConnector style={{ background: '#854CE6' }} />}
+                                    <TimelineDot variant='outline' ><Avatar alt="Loading.." src={education.img} /></TimelineDot>
+                                    {<TimelineConnector style={{ background: '#854CE6' }} />}
                                 </TimelineSeparator>
                             </TimelineItem>
                         ))}
@@ -106,4 +107,4 @@ const index = () => {
     )
 }
 
-export default index
+export default index;

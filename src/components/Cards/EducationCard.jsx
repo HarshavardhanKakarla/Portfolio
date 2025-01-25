@@ -55,7 +55,7 @@ const Card = styled.div`
         gap: 8px;
         width: 300px;
     }
-
+    
     &:hover ${Document}{
         display: flex;
     }

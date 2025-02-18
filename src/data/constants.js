@@ -13,6 +13,7 @@ export const Bio = {
   roles: [
     "Mern Stack Developer",
     "Web Designer",
+    "ML model Developer",
     "UI/UX Designer",
     "Content Writer",
   ],
@@ -20,9 +21,9 @@ export const Bio = {
     "I am a driven and adaptable professional, constantly seeking new challenges and opportunities for growth. My enthusiasm for learning fuels my commitment to delivering exceptional results. With a positive attitude and a growth mindset, I am dedicated to making meaningful contributions and achieving remarkable successes.",
   github: "https://github.com/HarshavardhanKakarla",
   resume:
-    "",
+    "https://drive.google.com/file/d/1Vgu2NjmuG1bEbxGwW8G_gT2l_EWED85E/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/harsha-vardhan-kakarla-3a7751256?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-  twitter: "",
+  twitter: "..",
   insta: "",
   facebook: "",
   mail:"mailto: kakarlaharshavardhan@gmail.com"
@@ -250,7 +251,7 @@ export const education = [
     img: nitp,
     school: "National Institute of Technology Patna",
     date: "Oct 2022 - Sep 2026",
-    grade: "8.71 CGPA",
+    grade: "8.74 CGPA",
     desc: "I am currently pursuing a Bachelor's degree in Computer Science and Engineering at National Institute of Technology Patna. I have completed 5 semesters and have a CGPA of ---. I have taken courses in Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Computer Networks, among others. I am also a member of the Google Developers Student Club (GDSC) at NIT Patna, where I am learning and working on exciting projects with a team of talented developers.",
     degree: "Bachelor of Technology - Mathematics and Computing Technology",
   },
@@ -320,6 +321,19 @@ export const projects = [
         github: "https://github.com/upasana0710",
       },
     ],*/
+  },
+  {
+    id: 13,
+    title: "Music Recommendation Sytem",
+    date: "Dec 2024",
+    description:
+      "The Music Recommendation System is designed to suggest personalized music recommendations based on user preferences and listening history. The project leverages machine learning techniques, particularly convolutional neural networks (CNNs), to analyze and predict user preferences for various music tracks",
+    image:
+      "https://camo.githubusercontent.com/a8b3e1ebf26d4c95f75bc6671189a3590eb67eb8332d7c7452492990e731efb9/68747470733a2f2f77617265686f7573652d63616d6f2e696e67726573732e636d68312e707366686f737465642e6f72672f356137383335396561323762643261633232336437656662306639303831306437373930383436312f363837343734373037333361326632663633366336663735363432653637363937343638373536323735373336353732363336663665373436353665373432653633366636643266363137333733363537343733326633383339333633363339333232663332333433343333333033333339333832663333333636363330363533333636333032643331333336333632326433313331363533373264333833323335333832643334363433303633333936333635333136353334333133393265363736393636",
+    tags: ["Python", "Pandas", "Natural Language ToolKit", "Streamlit", "Pickle", "Jupyter"],
+    category: "machine learning",
+    github: "https://github.com/HarshavardhanKakarla/Music_Recommendation_System",
+    webapp: "https://github.com/HarshavardhanKakarla/Music_Recommendation_System",
   },
   {
     id: 1,

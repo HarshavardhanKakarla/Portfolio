@@ -80,7 +80,7 @@ const index = () => {
             <Wrapper>
                 <Title>Experience</Title>
                 <Desc>
-                    My work experience as a software engineer and working on different companies and projects.
+                    My work experience as a Web Developer, machine learning engineer and researcher by working on different projects through my period of education.
                 </Desc>
                 <TimelineSection>
                     <Timeline>

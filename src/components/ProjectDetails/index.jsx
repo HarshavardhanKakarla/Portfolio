@@ -185,7 +185,7 @@ const Button = styled.a`
 const index = ({ openModal, setOpenModal }) => {
     const project = openModal?.project;
     return (
-        <Modal open={true} onClose={() => setOpenModal({ state: false, project: null })}>
+        <Modal open={true} onClose={() => setOpenModal({ state: false, project: null, certificate: null })}>
             <Container>
                 <Wrapper>
                     <CloseRounded
@@ -195,7 +195,7 @@ const index = ({ openModal, setOpenModal }) => {
                             right: "20px",
                             cursor: "pointer",
                         }}
-                        onClick={() => setOpenModal({ state: false, project: null })}
+                        onClick={() => setOpenModal({ state: false, project: null, certificate: null })}
                     />
                     <Image src={project?.image} />
                     <Title>{project?.title}</Title>

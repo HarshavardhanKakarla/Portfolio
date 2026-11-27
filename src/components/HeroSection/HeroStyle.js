@@ -98,7 +98,7 @@ export const Img = styled.img`
   height: 100%;
   max-width: 400px;
   max-height: 400px;
-  border-radius: 40%;
+  border-radius: 30%;
   border: 4px solid ${({ theme }) => theme.primary};
 
   @media (max-width: 768px) {

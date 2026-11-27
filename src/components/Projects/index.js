@@ -12,7 +12,7 @@ const Projects = ({openModal,setOpenModal}) => {
       <Wrapper>
         <Title>Projects</Title>
         <Desc>
-          I have worked on a wide range of projects. From web apps to android apps. Here are some of my projects.
+          I have worked on a wide range of projects. From web apps to machine learning models. Here are some of my projects...
         </Desc>
         <ToggleButtonGroup >
           {toggle === 'all' ?
@@ -27,20 +27,20 @@ const Projects = ({openModal,setOpenModal}) => {
             <ToggleButton value="web app" onClick={() => setToggle('web app')}>WEB APP'S</ToggleButton>
           }
           <Divider />
-          {toggle === 'designs' ?
-            <ToggleButton active value="designs" onClick={() => setToggle('designs')}>UI/UX Designs</ToggleButton>
-            :
-            <ToggleButton value="designs" onClick={() => setToggle('designs')}>UI/UX Designs</ToggleButton>
-          }
-          <Divider />
           {toggle === 'machine learning' ?
             <ToggleButton active value="machine learning" onClick={() => setToggle('machine learning')}>MACHINE LEARNING</ToggleButton>
             :
             <ToggleButton value="machine learning" onClick={() => setToggle('machine learning')}>MACHINE LEARNING</ToggleButton>
           }
           <Divider />
+          {toggle === 'designs' ?
+            <ToggleButton active value="designs" onClick={() => setToggle('designs')}>UI/UX Designs</ToggleButton>
+            :
+            <ToggleButton value="designs" onClick={() => setToggle('designs')}>UI/UX Designs</ToggleButton>
+          }
+          <Divider />
           {toggle === 'others' ?
-            <ToggleButton active value="others" onClick={() => setToggle('others')}>Others</ToggleButton>
+            <ToggleButton active value="others" onClick={() => setToggle('others')}>Others...</ToggleButton>
             :
             <ToggleButton value="others" onClick={() => setToggle('others')}>Others</ToggleButton>
           }

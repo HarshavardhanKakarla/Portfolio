@@ -13,7 +13,9 @@ import Footer from "./components/Footer";
 import Experience from "./components/Experience";
 import Education from "./components/Education";
 import ProjectDetails from "./components/ProjectDetails";
+import CertificationDetails from "./components/CertificationDetails";
 import styled from "styled-components";
+import Certifications from "./components/Certifications/index.js";
 
 const Body = styled.div`
   background-color: ${({ theme }) => theme.bg};
@@ -28,7 +30,7 @@ const Wrapper = styled.div`
 `
 function App() {
   const [darkMode, setDarkMode] = useState(true);
-  const [openModal, setOpenModal] = useState({ state: false, project: null });
+  const [openModal, setOpenModal] = useState({ state: false, project: null, certificate: null });
   console.log(openModal)
   return (
     <ThemeProvider theme={darkMode ? darkTheme : lightTheme}>
@@ -43,11 +45,15 @@ function App() {
           <Projects openModal={openModal} setOpenModal={setOpenModal} />
           <Wrapper>
             <Education />
+            <Certifications openModal={openModal} setOpenModal={setOpenModal} />
             <Contact />
           </Wrapper>
           <Footer />
-          {openModal.state &&
+          {openModal.state && openModal.project &&
             <ProjectDetails openModal={openModal} setOpenModal={setOpenModal} />
+          }
+          {openModal.state && openModal.certificate &&
+            <CertificationDetails openModal={openModal} setOpenModal={setOpenModal} />
           }
         </Body>
         

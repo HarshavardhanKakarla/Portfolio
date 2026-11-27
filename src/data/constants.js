@@ -29,6 +29,7 @@ export const Bio = {
     "Machine Learning Engineer",
     "AI/ML Enthusiast",
     "UI/UX Designer",
+    "Story Writer",
   ],
   description:
     "I am a self-driven and adaptable professional, constantly seeking new challenges and opportunities for growth. My enthusiasm for learning fuels my commitment to delivering exceptional results. With a positive attitude and a growth mindset, I am dedicated to making meaningful contributions and achieving remarkable successes.",
@@ -694,6 +695,7 @@ export const projects = [
 
 export const certifications = [
   {
+
     id: 0,
     title: "Summer Research Fellowship 2026",
     organisation: "IISc Bengaluru",
@@ -721,5 +723,3 @@ export const certifications = [
   },
   
 ]
-
-

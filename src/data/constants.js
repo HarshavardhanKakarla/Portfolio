@@ -289,7 +289,7 @@ export const experiences = [
     img: "https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/gdsc.jpeg?alt=media&token=c162329c-efaa-4be8-a173-8d3f4c48ea70",
     role: "UI/UX Designer",
     company: "GDSC NIT Patna",
-    date: "Nov 2023 - Present",
+    date: "Nov 2023 - May 2026",
     desc: "As a UI/UX designer at the Google Developers Student Club (GDSC), I have had the opportunity to work on exciting projects and collaborate with talented developers who share my passion for technology. Through my involvement with GDSC, I have also had the opportunity to host and participate in numerous events, including hackathons, study jams, and workshops.",
     skills: ["Figma", "Prototyping", "Creative", "Team work", "Photoshop"],
     doc: ""
@@ -301,7 +301,7 @@ export const education = [
     id: 0,
     img: nitp,
     school: "National Institute of Technology Patna",
-    date: "Oct 2022 - Sep 2027",
+    date: "Nov 2022 - May 2027",
     grade: "8.65 CGPA",
     desc: "I am currently pursuing a Bachelor's degree in Mathematics and Computing Technology at National Institute of Technology Patna. I have a CGPA of 8.65. I have taken courses in Machine Learning, Operational Research, Computer Networks, Cryptography, Operating Systems, Parallel Computing, Artificial Intelligence, and Computer Architecture among others. I am also a member of the Google Developers Student Club (GDSC) at NIT Patna, where I am learning and working on exciting projects with a team of talented developers.",
     degree: "Bachelor of Technology - Mathematics and Computing Technology",
@@ -330,7 +330,7 @@ export const projects = [
   {
     id: 34,
     title: "Veritas — Autonomous Warehouse Auditor",
-    date: "Dec 2026",
+    date: "Oct 2026 - Dec 2026",
     description:
       "Veritas is an autonomous warehouse inventory auditing system powered by ROS 2, robotics simulation, and live computer vision perception. Tracks AMR navigation poses, detects shelf discrepancies in real time, and exports audit reports.",
     image: veritas,
@@ -342,7 +342,7 @@ export const projects = [
   {
     id: 33,
     title: "Fitness Monitor — AI Form & Rep Tracker",
-    date: "Dec 2026",
+    date: "Jan 2026 - May 2026",
     description:
       "A production-level real-time AI fitness monitoring application using webcam pose estimation to classify exercises (squats, pushups, pullups), count repetitions, score movement form, and log workout analytics.",
     image: fitness,
@@ -354,7 +354,7 @@ export const projects = [
   {
     id: 32,
     title: "ResearchOS — Production RAG Assistant",
-    date: "Dec 2026",
+    date: "Sep 2026 - Nov 2026",
     description:
       "A production-grade RAG research assistant deployed on AWS EC2. Upload research papers (PDF, TXT, Markdown), ask focused questions, and receive structured, source-grounded answers with traceable citations and evaluation metrics.",
     image: researchos,
@@ -366,7 +366,7 @@ export const projects = [
   {
     id: 31,
     title: "StrideAI — Running Biomechanics Platform",
-    date: "Dec 2026",
+    date: "Nov 2026",
     description:
       "AI-powered running biomechanics and gait analysis mobile platform built with React Native. Analyzes athlete running form, cadence, and stride metrics to deliver actionable performance insights.",
     image: "",
@@ -402,7 +402,7 @@ export const projects = [
   {
     id: 25,
     title: "TeamTrack",
-    date: "Nov 2026",
+    date: "Dec 2025 - Feb 2026",
     description:
       "TeamTrack is a web application designed to streamline team task management, which can be expanded into a team management tool by adding organisation registrations. Features robust Bcrypt.js encryption, MongoDB for scalable data management improving performance by 45%, and comprehensive activity tracking with detailed logs.",
     image: taskme,
@@ -414,7 +414,7 @@ export const projects = [
   {
     "id": 12,
     "title": "Real-Time Drowsiness Detection System",
-    "date": "Feb 2025",
+    "date": "Feb 2026",
     "description":
       "Built a real-time drowsiness detection system using OpenCV and deep learning, capable of monitoring eye aspect ratio and alerting users when signs of fatigue are detected during driving.",
     "image": drow,
@@ -447,7 +447,7 @@ export const projects = [
   {
     id: 14,
     title: "AgriDetect - Plant Disease Recognition",
-    date: "Dec 2024",
+    date: "Dec 2024- Jan 2025",
     description:
       "AgriDetect is a deep learning-based system designed to identify plant diseases from leaf images. The project leverages convolutional neural networks (CNNs) to classify and detect diseases, helping farmers and researchers take timely action to protect crops. The application integrates a web interface for uploading plant images, processes them using a trained model, and provides accurate predictions of plant health conditions.",
     image: agri,
@@ -506,20 +506,6 @@ export const projects = [
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/Food-del",
     webapp: "https://food-del-mu-seven.vercel.app",
-    /*member: [
-      {
-        name: "Rishav Chanda",
-        img: "https://avatars.githubusercontent.com/u/64485885?v=4",
-        linkedin: "https://www.linkedin.com/in/rishav-chanda-b89a791b3/",
-        github: "https://github.com/rishavchanda/",
-      },
-      {
-        name: "Upasana Chaudhuri",
-        img: "https://avatars.githubusercontent.com/u/100614635?v=4",
-        linkedin: "https://www.linkedin.com/in/upasana-chaudhuri-2a2bb5231/",
-        github: "https://github.com/upasana0710",
-      },
-    ],*/
   },
   {
     id: 21,

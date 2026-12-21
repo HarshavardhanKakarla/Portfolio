@@ -2,10 +2,10 @@ import React from 'react'
 import styled from 'styled-components'
 
 const Card = styled.div`
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(244, 247, 252, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.05);
+  border: 1px solid rgba(30, 58, 138, 0.12);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
   border-radius: 18px;
   overflow: hidden;
   padding: 18px;
@@ -18,8 +18,8 @@ const Card = styled.div`
 
   &:hover {
     transform: translateY(-6px);
-    border-color: rgba(79, 70, 229, 0.38);
-    box-shadow: 0 20px 44px rgba(79, 70, 229, 0.12);
+    border-color: rgba(37, 99, 235, 0.42);
+    box-shadow: 0 20px 44px rgba(37, 99, 235, 0.14);
   }
 `;
 

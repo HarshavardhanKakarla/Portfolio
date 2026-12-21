@@ -8,16 +8,16 @@ const Card = styled.div`
   display: flex;
   flex-direction: column;
   gap: 14px;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(244, 247, 252, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+  border: 1px solid rgba(30, 58, 138, 0.12);
+  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.06);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 
   &:hover {
     transform: translateY(-4px);
-    border-color: rgba(79, 70, 229, 0.35);
-    box-shadow: 0 16px 36px rgba(79, 70, 229, 0.1);
+    border-color: rgba(37, 99, 235, 0.4);
+    box-shadow: 0 16px 36px rgba(37, 99, 235, 0.12);
   }
 `;
 
@@ -80,9 +80,9 @@ const Skill = styled.span`
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.74rem;
   font-weight: 500;
-  color: #4338CA;
-  background: rgba(79, 70, 229, 0.08);
-  border: 1px solid rgba(79, 70, 229, 0.18);
+  color: #1D4ED8;
+  background: rgba(37, 99, 235, 0.09);
+  border: 1px solid rgba(37, 99, 235, 0.2);
   padding: 3px 9px;
   border-radius: 6px;
 `;

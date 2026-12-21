@@ -2,10 +2,10 @@ import { Link as LinkR } from 'react-router-dom';
 import styled from 'styled-components';
 
 export const Nav = styled.header`
-  background: rgba(250, 249, 246, 0.84);
+  background: rgba(227, 234, 244, 0.85);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+  border-bottom: 1px solid rgba(30, 58, 138, 0.1);
   height: 72px;
   display: flex;
   align-items: center;
@@ -41,12 +41,12 @@ export const LogoBadge = styled.div`
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #0D9488 100%);
   display: flex;
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28);
 `;
 
 export const Span = styled.span`
@@ -103,8 +103,8 @@ export const NavLink = styled.a`
 `;
 
 export const GitHubButton = styled.a`
-  border: 1px solid rgba(79, 70, 229, 0.25);
-  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  background: rgba(244, 247, 252, 0.8);
   justify-content: center;
   display: flex;
   align-items: center;
@@ -120,10 +120,10 @@ export const GitHubButton = styled.a`
   transition: all 0.25s ease;
 
   &:hover {
-    background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+    background: linear-gradient(135deg, #2563EB 0%, #0D9488 100%);
     border-color: transparent;
     color: #FFFFFF;
-    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.3);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.28);
     transform: translateY(-1px);
   }
 `;

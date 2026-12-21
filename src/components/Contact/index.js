@@ -76,10 +76,10 @@ const ContactForm = styled.form`
   width: 100%;
   display: flex;
   flex-direction: column;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(244, 247, 252, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  border: 1px solid rgba(30, 58, 138, 0.12);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
   padding: 28px;
   border-radius: 18px;
   gap: 14px;
@@ -129,7 +129,7 @@ const ContactInputMessage = styled.textarea`
 const ContactButton = styled.button`
   width: 100%;
   text-align: center;
-  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #0D9488 100%);
   padding: 14px 18px;
   margin-top: 4px;
   border-radius: 12px;

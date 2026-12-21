@@ -120,7 +120,7 @@ export const Title = styled.h1`
   animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
 
   span.gradient {
-    background: linear-gradient(120deg, #4F46E5 0%, #0284C7 45%, #0D9488 75%, #4F46E5 100%);
+    background: linear-gradient(120deg, #1D4ED8 0%, #0D9488 50%, #4F46E5 100%);
     background-size: 200% 200%;
     animation: ${gradientShift} 6s ease infinite;
     -webkit-background-clip: text;
@@ -190,8 +190,8 @@ export const ResumeButton = styled.a`
   cursor: pointer;
   font-size: 0.98rem;
   font-weight: 600;
-  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
-  box-shadow: 0 10px 26px rgba(79, 70, 229, 0.28);
+  background: linear-gradient(135deg, #2563EB 0%, #0D9488 100%);
+  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.28);
   transition: all 0.25s ease;
 
   &::before {
@@ -226,9 +226,9 @@ export const SecondaryButton = styled.a`
   cursor: pointer;
   font-size: 0.98rem;
   font-weight: 600;
-  background: #FFFFFF;
-  border: 1px solid rgba(15, 23, 42, 0.12);
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+  background: rgba(244, 247, 252, 0.9);
+  border: 1px solid rgba(30, 58, 138, 0.14);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
   transition: all 0.25s ease;
 
   &:hover {

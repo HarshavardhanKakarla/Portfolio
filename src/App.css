@@ -15,7 +15,7 @@ html {
 body {
   margin: 0px !important;
   padding: 0;
-  background-color: #FAF9F6;
+  background-color: #E3EAF4;
   color: #0F172A;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -23,8 +23,8 @@ body {
 }
 
 ::selection {
-  background: rgba(79, 70, 229, 0.18);
-  color: #312E81;
+  background: rgba(37, 99, 235, 0.2);
+  color: #1E3A8A;
 }
 
 /* Scrollbar */
@@ -34,14 +34,14 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #FAF9F6;
+  background: #D7E1EE;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(15, 23, 42, 0.18);
+  background: rgba(30, 58, 138, 0.24);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(79, 70, 229, 0.55);
+  background: rgba(37, 99, 235, 0.6);
 }

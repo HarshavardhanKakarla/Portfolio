@@ -19,10 +19,10 @@ import { useState } from "react";
 const Body = styled.div`
   background-color: ${({ theme }) => theme.bg};
   background-image:
-    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(79, 70, 229, 0.08), transparent),
-    radial-gradient(ellipse 65% 45% at 90% 25%, rgba(14, 165, 233, 0.08), transparent),
-    radial-gradient(ellipse 50% 40% at 50% 90%, rgba(217, 119, 6, 0.04), transparent),
-    radial-gradient(rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+    radial-gradient(ellipse 80% 50% at 12% -10%, rgba(37, 99, 235, 0.14), transparent),
+    radial-gradient(ellipse 65% 45% at 88% 22%, rgba(13, 148, 136, 0.12), transparent),
+    radial-gradient(ellipse 55% 45% at 50% 88%, rgba(79, 70, 229, 0.08), transparent),
+    radial-gradient(rgba(30, 58, 138, 0.06) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 100% 100%, 30px 30px;
   width: 100%;
   overflow-x: hidden;
@@ -32,11 +32,11 @@ const Body = styled.div`
 const SectionBand = styled.div`
   background: linear-gradient(
     180deg,
-    rgba(241, 245, 249, 0.72) 0%,
-    rgba(255, 255, 255, 0.45) 50%,
-    rgba(250, 249, 246, 0) 100%
+    rgba(211, 222, 237, 0.78) 0%,
+    rgba(227, 234, 244, 0.55) 55%,
+    rgba(227, 234, 244, 0) 100%
   );
-  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  border-top: 1px solid rgba(30, 58, 138, 0.08);
   width: 100%;
 `
 

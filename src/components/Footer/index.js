@@ -9,8 +9,8 @@ const FooterContainer = styled.footer`
   padding: 2.5rem 1.5rem;
   display: flex;
   justify-content: center;
-  border-top: 1px solid rgba(15, 23, 42, 0.07);
-  background: #F1F5F9;
+  border-top: 1px solid rgba(30, 58, 138, 0.1);
+  background: #D4DFEE;
 `;
 
 const FooterWrapper = styled.div`
@@ -27,7 +27,7 @@ const Logo = styled.div`
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: 1.25rem;
-  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+  background: linear-gradient(135deg, #1D4ED8 0%, #0D9488 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 `;
@@ -69,7 +69,7 @@ const SocialMediaIcon = styled.a`
   &:hover {
     color: #FFFFFF;
     border-color: transparent;
-    background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+    background: linear-gradient(135deg, #1D4ED8 0%, #0D9488 100%);
   }
 `;
 

@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Portfolio/static/css/main.8881e6b8.css",
-    "main.js": "/Portfolio/static/js/main.6db61ef0.js",
+    "main.js": "/Portfolio/static/js/main.8d7b8ac0.js",
     "static/media/food.png": "/Portfolio/static/media/food.2cd3ad4824d8f6ab39a8.png",
     "static/media/agri.png": "/Portfolio/static/media/agri.a721161260edff12c833.png",
     "static/media/musicrecom.png": "/Portfolio/static/media/musicrecom.593de3973e2548a55d06.png",
@@ -13,7 +13,7 @@
     "static/media/genai.jpg": "/Portfolio/static/media/genai.872b0299fe9b0b939d9b.jpg",
     "static/media/uber.png": "/Portfolio/static/media/uber.25f5dc06563debefb30b.png",
     "static/media/logo512.png": "/Portfolio/static/media/logo512.30b59b81e2369fe16cf7.png",
-    "static/media/c1.jpg": "/Portfolio/static/media/c1.4da019191280af9071cb.jpg",
+    "static/media/profile.jpg": "/Portfolio/static/media/profile.00d6607dd51c18bb4e94.jpg",
     "static/media/fitness.png": "/Portfolio/static/media/fitness.e6a6473aeee2e634f2a5.png",
     "static/media/cryp.png": "/Portfolio/static/media/cryp.db4505fafd31df4540b1.png",
     "static/media/soundcache.png": "/Portfolio/static/media/soundcache.63870e8c5a987ab02fed.png",
@@ -30,10 +30,10 @@
     "static/media/brick.png": "/Portfolio/static/media/brick.d66e998c22f14a8d23b7.png",
     "index.html": "/Portfolio/index.html",
     "main.8881e6b8.css.map": "/Portfolio/static/css/main.8881e6b8.css.map",
-    "main.6db61ef0.js.map": "/Portfolio/static/js/main.6db61ef0.js.map"
+    "main.8d7b8ac0.js.map": "/Portfolio/static/js/main.8d7b8ac0.js.map"
   },
   "entrypoints": [
     "static/css/main.8881e6b8.css",
-    "static/js/main.6db61ef0.js"
+    "static/js/main.8d7b8ac0.js"
   ]
 }

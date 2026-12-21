@@ -7,7 +7,6 @@ import {
   HeroRightContainer,
   ImageFrame,
   Img,
-  FloatingBadge,
   HeroInnerContainer,
   StatusPill,
   TextLoop,
@@ -20,7 +19,7 @@ import {
   ResumeButton,
   SecondaryButton,
 } from './HeroStyle'
-import HeroIm from '../../images/c1.jpg'
+import HeroIm from '../../images/profile.jpg'
 import Typewriter from 'typewriter-effect';
 import { Bio } from '../../data/constants';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
@@ -84,10 +83,6 @@ const HeroSection = () => {
           <HeroRightContainer id="Right">
             <ImageFrame>
               <Img src={HeroIm} alt="Harshavardhan Kakarla" />
-              <FloatingBadge>
-                <strong>AI • CV • Full-Stack</strong>
-                <span>450+ DSA • RAG &amp; ROS 2</span>
-              </FloatingBadge>
             </ImageFrame>
           </HeroRightContainer>
         </HeroInnerContainer>

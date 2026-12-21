@@ -33,16 +33,39 @@ const pulseGlow = keyframes`
   }
 `;
 
+const gradientShift = keyframes`
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+`;
+
+const auraPulse = keyframes`
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+`;
+
 export const HeroContainer = styled.section`
   display: flex;
   justify-content: center;
   position: relative;
-  padding: 72px 24px 88px;
+  padding: 76px 24px 92px;
   z-index: 1;
   overflow: hidden;
 
   @media (max-width: 960px) {
-    padding: 48px 18px 64px;
+    padding: 48px 18px 68px;
   }
 `;
 
@@ -58,7 +81,7 @@ export const HeroBg = styled.div`
   overflow: hidden;
   padding: 0 30px;
   transform: translateX(-50%) translateY(-50%);
-  opacity: 0.45;
+  opacity: 0.5;
   pointer-events: none;
 
   @media (max-width: 960px) {
@@ -74,11 +97,11 @@ export const HeroInnerContainer = styled.div`
   align-items: center;
   width: 100%;
   max-width: 1200px;
-  gap: 48px;
+  gap: 52px;
 
   @media (max-width: 960px) {
     flex-direction: column;
-    gap: 36px;
+    gap: 40px;
   }
 `;
 
@@ -101,15 +124,16 @@ export const StatusPill = styled.div`
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 14px;
+  padding: 6px 15px;
   border-radius: 999px;
-  background: rgba(124, 58, 237, 0.12);
-  border: 1px solid rgba(124, 58, 237, 0.3);
+  background: rgba(124, 58, 237, 0.14);
+  border: 1px solid rgba(124, 58, 237, 0.35);
   color: #E2E8F0;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
   font-weight: 500;
   margin-bottom: 20px;
+  animation: ${fadeUp} 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
 
   span.dot {
     width: 8px;
@@ -123,15 +147,17 @@ export const StatusPill = styled.div`
 export const Title = styled.h1`
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
-  font-size: clamp(2.4rem, 4.8vw, 3.75rem);
+  font-size: clamp(2.5rem, 5vw, 3.9rem);
   color: ${({ theme }) => theme.text_primary};
-  line-height: 1.12;
+  line-height: 1.1;
   letter-spacing: -0.03em;
   margin-bottom: 14px;
   animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
 
   span.gradient {
-    background: linear-gradient(135deg, #A78BFA 0%, #38BDF8 60%, #2DD4BF 100%);
+    background: linear-gradient(120deg, #A78BFA 0%, #38BDF8 45%, #2DD4BF 75%, #A78BFA 100%);
+    background-size: 200% 200%;
+    animation: ${gradientShift} 6s ease infinite;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
@@ -147,6 +173,7 @@ export const TextLoop = styled.div`
   color: ${({ theme }) => theme.text_secondary};
   line-height: 1.5;
   margin-bottom: 18px;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
 
   @media (max-width: 960px) {
     justify-content: center;
@@ -164,6 +191,7 @@ export const SubTitle = styled.p`
   margin-bottom: 28px;
   max-width: 580px;
   color: ${({ theme }) => theme.text_secondary};
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
 
   @media (max-width: 640px) {
     font-size: 0.96rem;
@@ -176,6 +204,7 @@ export const CTAGroup = styled.div`
   align-items: center;
   gap: 14px;
   margin-bottom: 28px;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
 
   @media (max-width: 960px) {
     justify-content: center;
@@ -183,24 +212,40 @@ export const CTAGroup = styled.div`
 `;
 
 export const ResumeButton = styled.a`
+  position: relative;
+  overflow: hidden;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 13px 28px;
+  padding: 14px 30px;
   color: #FFFFFF;
   border-radius: 12px;
   cursor: pointer;
   font-size: 0.98rem;
   font-weight: 600;
   background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%);
-  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.35);
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.38);
   transition: all 0.25s ease;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(115deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+    transition: left 0.55s ease;
+  }
 
   &:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 36px rgba(124, 58, 237, 0.5);
+    box-shadow: 0 14px 38px rgba(6, 182, 212, 0.45);
+    &::before {
+      left: 140%;
+    }
   }
 `;
 
@@ -210,19 +255,20 @@ export const SecondaryButton = styled.a`
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 13px 26px;
+  padding: 14px 26px;
   color: ${({ theme }) => theme.text_primary};
   border-radius: 12px;
   cursor: pointer;
   font-size: 0.98rem;
   font-weight: 500;
   background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
   transition: all 0.25s ease;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.08);
-    border-color: rgba(56, 189, 248, 0.45);
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(56, 189, 248, 0.5);
     transform: translateY(-2px);
   }
 `;
@@ -231,6 +277,7 @@ export const SocialMediaIcons = styled.div`
   display: flex;
   align-items: center;
   gap: 12px;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
 `;
 
 export const SocialMediaIcon = styled.a`
@@ -241,15 +288,15 @@ export const SocialMediaIcon = styled.a`
   height: 42px;
   border-radius: 11px;
   background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   color: ${({ theme }) => theme.text_secondary};
-  transition: all 0.2s ease;
+  transition: all 0.22s ease;
 
   &:hover {
     color: #FFFFFF;
-    background: rgba(124, 58, 237, 0.22);
-    border-color: rgba(124, 58, 237, 0.5);
-    transform: translateY(-2px);
+    background: rgba(124, 58, 237, 0.24);
+    border-color: rgba(124, 58, 237, 0.55);
+    transform: translateY(-3px);
   }
 `;
 
@@ -269,63 +316,51 @@ export const HeroRightContainer = styled.div`
 
 export const ImageFrame = styled.div`
   position: relative;
-  padding: 6px;
+  padding: 4px;
   border-radius: 28px;
-  background: linear-gradient(135deg, rgba(124, 58, 237, 0.7), rgba(6, 182, 212, 0.7));
+  background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 50%, #F59E0B 100%);
+  background-size: 200% 200%;
+  animation: ${floatSlow} 6s ease-in-out infinite, ${gradientShift} 8s ease infinite;
   box-shadow:
-    0 0 60px rgba(124, 58, 237, 0.22),
-    0 0 90px rgba(6, 182, 212, 0.12);
-  animation: ${floatSlow} 6s ease-in-out infinite;
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    0 0 60px rgba(124, 58, 237, 0.28),
+    0 0 90px rgba(6, 182, 212, 0.16);
+  transition: transform 0.35s ease;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -18px;
+    border-radius: 36px;
+    background: radial-gradient(circle, rgba(124, 58, 237, 0.35) 0%, rgba(6, 182, 212, 0.2) 45%, transparent 72%);
+    filter: blur(22px);
+    z-index: -1;
+    animation: ${auraPulse} 5s ease-in-out infinite;
+  }
+
+  &:hover {
+    transform: scale(1.02);
+  }
 
   @media (prefers-reduced-motion: reduce) {
     animation: none;
+    &::before {
+      animation: none;
+    }
   }
 `;
 
 export const Img = styled.img`
   display: block;
-  width: 340px;
-  height: 360px;
+  width: 350px;
+  height: 410px;
   object-fit: cover;
-  border-radius: 22px;
+  object-position: center 15%;
+  border-radius: 24px;
   background: #0D111A;
 
   @media (max-width: 640px) {
-    width: 260px;
-    height: 280px;
-  }
-`;
-
-export const FloatingBadge = styled.div`
-  position: absolute;
-  bottom: -16px;
-  left: -18px;
-  padding: 10px 16px;
-  border-radius: 14px;
-  background: rgba(15, 23, 42, 0.92);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-
-  strong {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 0.9rem;
-    color: #F8FAFC;
-  }
-
-  span {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.72rem;
-    color: #38BDF8;
-  }
-
-  @media (max-width: 640px) {
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: -18px;
-    white-space: nowrap;
+    width: 270px;
+    height: 320px;
   }
 `;

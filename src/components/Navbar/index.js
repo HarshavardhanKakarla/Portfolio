@@ -1,57 +1,100 @@
-import React from 'react'
-import { Nav, NavLink, NavbarContainer, Span, NavLogo, NavItems, GitHubButton, ButtonContainer, MobileIcon, MobileMenu, MobileNavLogo, MobileLink } from './NavbarStyledComponent'
+import React, { useEffect, useState } from 'react'
+import {
+  Nav,
+  NavLink,
+  NavbarContainer,
+  Span,
+  NavLogo,
+  LogoBadge,
+  NavItems,
+  GitHubButton,
+  ButtonContainer,
+  MobileIcon,
+  MobileMenu,
+  MobileLink,
+} from './NavbarStyledComponent'
 import { GiAmericanShield } from "react-icons/gi";
-import { FaBars } from 'react-icons/fa';
+import { FaBars, FaTimes, FaGithub } from 'react-icons/fa';
 import { Bio } from '../../data/constants';
-import { useTheme } from 'styled-components';
+import styled from 'styled-components';
+
+const ScrollProgressBar = styled.div`
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #7C3AED 0%, #06B6D4 60%, #2DD4BF 100%);
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.55);
+  transition: width 0.08s linear;
+  pointer-events: none;
+`;
 
 const Navbar = () => {
-  const [isOpen, setIsOpen] = React.useState(false);
-  const theme = useTheme()
+  const [isOpen, setIsOpen] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+      setScrollProgress(progress);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   return (
     <Nav>
+      <ScrollProgressBar style={{ width: `${scrollProgress}%` }} />
       <NavbarContainer>
-        <NavLogo to='/'>
-          <a style={{ display: "flex", alignItems: "center", color: "white", marginBottom: '20;', cursor: 'pointer' }}>
-            <GiAmericanShield  size="3rem" /> <Span>Harsha..</Span>
-          </a>
+        <NavLogo to='/' onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+          <LogoBadge>
+            <GiAmericanShield size="1.3rem" />
+          </LogoBadge>
+          <Span>Harsha<span>.dev</span></Span>
         </NavLogo>
-        <MobileIcon>
-          <FaBars onClick={() => {
-            setIsOpen(!isOpen)
-          }} />
+
+        <MobileIcon onClick={() => setIsOpen(!isOpen)}>
+          {isOpen ? <FaTimes /> : <FaBars />}
         </MobileIcon>
+
         <NavItems>
           <NavLink href="#about">About</NavLink>
-          <NavLink href='#skills'>Skills</NavLink>
-          <NavLink href='#experience'>Experience</NavLink>
-          <NavLink href='#projects'>Projects</NavLink>
-          <NavLink href='#education'>Education</NavLink>
+          <NavLink href="#skills">Skills</NavLink>
+          <NavLink href="#experience">Experience</NavLink>
+          <NavLink href="#projects">Projects</NavLink>
+          <NavLink href="#education">Education</NavLink>
+          <NavLink href="#certifications">Certifications</NavLink>
         </NavItems>
+
         <ButtonContainer>
-          <GitHubButton href={Bio.github} target="_blank">Github Profile</GitHubButton>
+          <GitHubButton href={Bio.github} target="_blank" rel="noreferrer">
+            <FaGithub size="1rem" />
+            GitHub
+          </GitHubButton>
         </ButtonContainer>
-        {
-          isOpen &&
+
+        {isOpen && (
           <MobileMenu isOpen={isOpen}>
-            <MobileLink href="#about" onClick={() => {
-              setIsOpen(!isOpen)
-            }}>About</MobileLink>
-            <MobileLink href='#skills' onClick={() => {
-              setIsOpen(!isOpen)
-            }}>Skills</MobileLink>
-            <MobileLink href='#experience' onClick={() => {
-              setIsOpen(!isOpen)
-            }}>Experience</MobileLink>
-            <MobileLink href='#projects' onClick={() => {
-              setIsOpen(!isOpen)
-            }}>Projects</MobileLink>
-            <MobileLink href='#education' onClick={() => {
-              setIsOpen(!isOpen)
-            }}>Education</MobileLink>
-            <GitHubButton style={{padding: '10px 16px',background: `${theme.primary}`, color: 'white',width: 'max-content'}} href={Bio.github} target="_blank">Github Profile</GitHubButton>
+            <MobileLink href="#about" onClick={() => setIsOpen(false)}>About</MobileLink>
+            <MobileLink href="#skills" onClick={() => setIsOpen(false)}>Skills</MobileLink>
+            <MobileLink href="#experience" onClick={() => setIsOpen(false)}>Experience</MobileLink>
+            <MobileLink href="#projects" onClick={() => setIsOpen(false)}>Projects</MobileLink>
+            <MobileLink href="#education" onClick={() => setIsOpen(false)}>Education</MobileLink>
+            <MobileLink href="#certifications" onClick={() => setIsOpen(false)}>Certifications</MobileLink>
+            <GitHubButton
+              style={{ width: 'max-content', marginTop: '6px' }}
+              href={Bio.github}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaGithub size="1rem" />
+              GitHub Profile
+            </GitHubButton>
           </MobileMenu>
-        }
+        )}
       </NavbarContainer>
     </Nav>
   )

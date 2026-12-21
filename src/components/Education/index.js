@@ -1,4 +1,3 @@
-
 import React from 'react'
 import styled from 'styled-components'
 import Timeline from '@mui/lab/Timeline';
@@ -7,104 +6,110 @@ import TimelineSeparator from '@mui/lab/TimelineSeparator';
 import TimelineConnector from '@mui/lab/TimelineConnector';
 import TimelineContent from '@mui/lab/TimelineContent';
 import TimelineDot from '@mui/lab/TimelineDot';
-import { education} from '../../data/constants';
+import { education } from '../../data/constants';
 import EducationCard from '../Cards/EducationCard';
 import Avatar from '@mui/material/Avatar';
-const Container = styled.div`
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    position: relative;
-    z-index: 1;
-    align-items: center;
-    padding: 0px 0px 60px 0px;
-    @media (max-width: 960px) {
-        padding: 0px;
-    }
+import Reveal from '../../utils/Reveal';
+
+const Container = styled.section`
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  padding: 64px 24px 48px;
 `;
 
 const Wrapper = styled.div`
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-direction: column;
-    width: 100%;
-    max-width: 1350px;
-    padding: 40px 0px 0px 0px;
-    gap: 12px;
-    @media (max-width: 960px) {
-        flex-direction: column;
-    }
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px;
+  gap: 14px;
 `;
 
-const Title = styled.div`
-font-size: 42px;
-text-align: center;
-font-weight: 600;
-margin-top: 20px;
+const Eyebrow = styled.span`
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: ${({ theme }) => theme.accent};
+`;
+
+const Title = styled.h2`
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   color: ${({ theme }) => theme.text_primary};
-  @media (max-width: 768px) {
-      margin-top: 12px;
-      font-size: 32px;
-  }
 `;
 
-const Desc = styled.div`
-    font-size: 18px;
-    text-align: center;
-    max-width: 600px;
-    color: ${({ theme }) => theme.text_secondary};
-    @media (max-width: 768px) {
-        margin-top: 12px;
-        font-size: 16px;
-    }
+const Desc = styled.p`
+  font-size: 1.05rem;
+  text-align: center;
+  max-width: 620px;
+  line-height: 1.65;
+  color: ${({ theme }) => theme.text_secondary};
 `;
 
 const TimelineSection = styled.div`
-    width: 100%;
-    max-width: 1000px;
-    margin-top: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    @media (max-width: 660px) {
-        align-items: end;
-        margin-left:110px;
+  width: 100%;
+  max-width: 920px;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 
-    }
+  .MuiTimelineItem-root::before {
+    flex: 0;
+    padding: 0;
+  }
 `;
 
-
-
-const index = () => {
-    return (
-        <Container id="education">
-            <Wrapper>
-                <Title>Education</Title>
-                <Desc>
-                    My education has been a journey of self-discovery and growth. My educational details are as follows.
-                </Desc>
-                <TimelineSection>
-                    <Timeline position='left'>
-                        {education.map((education,index) => (
-                            <TimelineItem >
-                                <TimelineContent sx={{ py: '12px', px: 2 }}>
-                                    <EducationCard education={education}/>
-                                </TimelineContent>
-                                <TimelineSeparator>
-                                    <TimelineDot variant='outline' ><Avatar alt="Loading.." src={education.img} /></TimelineDot>
-                                    {<TimelineConnector style={{ background: '#854CE6' }} />}
-                                </TimelineSeparator>
-                            </TimelineItem>
-                        ))}
-                    </Timeline>
-                </TimelineSection>
-            </Wrapper>
-        </Container>
-    )
+const Education = () => {
+  return (
+    <Container id="education">
+      <Wrapper>
+        <Eyebrow>Academic Background</Eyebrow>
+        <Title>Education</Title>
+        <Desc>
+          Academic foundation in Mathematics, Computing Technology, Algorithms, and Artificial Intelligence.
+        </Desc>
+        <TimelineSection>
+          <Timeline sx={{ width: '100%', padding: 0 }}>
+            {education.map((edu, index) => (
+              <TimelineItem key={edu.id ?? index}>
+                <TimelineSeparator>
+                  <TimelineDot
+                    variant="outlined"
+                    sx={{ borderColor: 'rgba(124, 58, 237, 0.7)', padding: '2px', background: '#0F172A' }}
+                  >
+                    <Avatar alt={edu.school} src={edu.img} sx={{ width: 34, height: 34 }} />
+                  </TimelineDot>
+                  {index !== education.length - 1 && (
+                    <TimelineConnector
+                      sx={{ background: 'linear-gradient(180deg, rgba(124,58,237,0.7), rgba(6,182,212,0.3))' }}
+                    />
+                  )}
+                </TimelineSeparator>
+                <TimelineContent sx={{ py: '12px', px: { xs: 1.5, sm: 2.5 } }}>
+                  <Reveal delay={index * 90} fullWidth>
+                    <EducationCard education={edu} />
+                  </Reveal>
+                </TimelineContent>
+              </TimelineItem>
+            ))}
+          </Timeline>
+        </TimelineSection>
+      </Wrapper>
+    </Container>
+  )
 }
 
-export default index;
+export default Education;

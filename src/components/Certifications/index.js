@@ -1,24 +1,33 @@
 import React from 'react'
-import { useState } from 'react'
-import { Container, Wrapper, Title, Desc, CardContainer} from './CertifyStyle'
-import { certifications, projects } from '../../data/constants'
+import { Container, Wrapper, Eyebrow, Title, Desc, CardContainer } from './CertifyStyle'
+import { certifications } from '../../data/constants'
 import CertificationCard from '../Cards/CertificationCard'
+import Reveal from '../../utils/Reveal'
 
-
-const Certifications = ({openModal,setOpenModal}) => {
-  const [toggle, setToggle] = useState('all');
+const Certifications = ({ openModal, setOpenModal }) => {
   return (
     <Container id="certifications">
       <Wrapper>
-        <Title>Certifications</Title>
-        <Desc>
-          Below are some of my certifications done during academic session through which I gained knowldege of different fields other than my academics.
-        </Desc>
-        
+        <Reveal>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '12px' }}>
+            <Eyebrow>Credentials</Eyebrow>
+            <Title>Certifications &amp; Fellowships</Title>
+            <Desc>
+              Fellowships and technical certifications complementing my academic and research work.
+            </Desc>
+          </div>
+        </Reveal>
+
         <CardContainer>
-          {certifications.map((certificate) => (
-              <CertificationCard certificate={certificate} openModal={openModal} setOpenModal={setOpenModal}/>
-            ))}
+          {certifications.map((certificate, idx) => (
+            <Reveal key={certificate.id ?? idx} delay={idx * 90} fullWidth fullHeight>
+              <CertificationCard
+                certificate={certificate}
+                openModal={openModal}
+                setOpenModal={setOpenModal}
+              />
+            </Reveal>
+          ))}
         </CardContainer>
       </Wrapper>
     </Container>

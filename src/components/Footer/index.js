@@ -1,87 +1,80 @@
 import styled from 'styled-components';
-import FacebookIcon from '@mui/icons-material/Facebook';
-import TwitterIcon from '@mui/icons-material/Twitter';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import InstagramIcon from '@mui/icons-material/Instagram';
-import { Bio } from '../../data/constants';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import MailIcon from '@mui/icons-material/Mail';
+import { Bio } from '../../data/constants';
 
-const FooterContainer = styled.div`
+const FooterContainer = styled.footer`
   width: 100%;
-  padding: 2rem 0;
+  padding: 2.5rem 1.5rem;
   display: flex;
   justify-content: center;
-  //background: linear-gradient(100.26deg, rgba(0, 102, 255, 0.05) 42.33%, rgba(150, 0, 225, 0.05) 127.07%);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(7, 9, 15, 0.9);
 `;
 
-
-const FooterWrapper = styled.footer`
+const FooterWrapper = styled.div`
   width: 100%;
   max-width: 1200px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 18px;
   align-items: center;
-  padding: 1rem;
   color: ${({ theme }) => theme.text_primary};
 `;
 
-const Logo = styled.h1`
-  font-weight: 600;
-  font-size: 20px;
-  color: ${({ theme }) => theme.primary};
+const Logo = styled.div`
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  background: linear-gradient(135deg, #A78BFA 0%, #38BDF8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 `;
 
 const Nav = styled.nav`
-  width: 100%;
-  max-width: 800px;
-  margin-top: 0.5rem;
   display: flex;
-  flex-direction: row;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 1.8rem;
   justify-content: center;
-  @media (max-width: 768px) {
-    flex-wrap: wrap;
-    gap: 1rem;
-    justify-content: center;
-    text-align: center;
-    font-size: 12px;
-  }
 `;
 
 const NavLink = styled.a`
-color: ${({ theme }) => theme.text_primary};
+  color: ${({ theme }) => theme.text_secondary};
   text-decoration: none;
-  font-size: 1.2rem;
-  transition: color 0.2s ease-in-out;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
   &:hover {
-    color: ${({ theme }) => theme.primary};
-  }
-  @media (max-width: 768px) {
-    font-size: 1rem;
+    color: ${({ theme }) => theme.text_primary};
   }
 `;
 
 const SocialMediaIcons = styled.div`
   display: flex;
-  margin-top: 1rem;
+  gap: 14px;
 `;
 
 const SocialMediaIcon = styled.a`
-  display: inline-block;
-  margin: 0 1rem;
-  font-size: 1.5rem;
-  color: ${({ theme }) => theme.text_primary};
-  transition: color 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: ${({ theme }) => theme.text_secondary};
+  transition: all 0.2s ease;
   &:hover {
-    color: ${({ theme }) => theme.primary};
+    color: #FFFFFF;
+    border-color: rgba(124, 58, 237, 0.5);
+    background: rgba(124, 58, 237, 0.18);
   }
 `;
 
 const Copyright = styled.p`
-  margin-top: 1.5rem;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: ${({ theme }) => theme.soft2};
   text-align: center;
 `;
@@ -90,26 +83,29 @@ function Footer() {
   return (
     <FooterContainer>
       <FooterWrapper>
-        <Logo>Harshavardhan</Logo>
+        <Logo>Harshavardhan Kakarla</Logo>
         <Nav>
           <NavLink href="#about">About</NavLink>
           <NavLink href="#skills">Skills</NavLink>
           <NavLink href="#experience">Experience</NavLink>
           <NavLink href="#projects">Projects</NavLink>
           <NavLink href="#education">Education</NavLink>
+          <NavLink href="#certifications">Certifications</NavLink>
         </Nav>
         <SocialMediaIcons>
-          <SocialMediaIcon href={Bio.facebook} target="display"><FacebookIcon /></SocialMediaIcon>
-          <SocialMediaIcon href={Bio.twitter} target="display"><TwitterIcon /></SocialMediaIcon>
-          <SocialMediaIcon href={Bio.linkedin} target="display"><LinkedInIcon /></SocialMediaIcon>
-          <SocialMediaIcon href={Bio.insta} target="display"><InstagramIcon /></SocialMediaIcon>
-          <SocialMediaIcon href={Bio.github} target="display"><GitHubIcon/></SocialMediaIcon>
-          <SocialMediaIcon href={Bio.mail} target="display"><MailIcon/></SocialMediaIcon>
+          <SocialMediaIcon href={Bio.github} target="_blank" rel="noreferrer" aria-label="GitHub">
+            <GitHubIcon fontSize="small" />
+          </SocialMediaIcon>
+          <SocialMediaIcon href={Bio.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <LinkedInIcon fontSize="small" />
+          </SocialMediaIcon>
+          <SocialMediaIcon href={Bio.mail.replace(/\s+/g, '')} target="_blank" rel="noreferrer" aria-label="Email">
+            <MailIcon fontSize="small" />
+          </SocialMediaIcon>
         </SocialMediaIcons>
         <Copyright>
-          &copy; 2024 Harshavardhan. All rights reserved.
+          &copy; {new Date().getFullYear()} Harshavardhan Kakarla. All rights reserved.
         </Copyright>
-
       </FooterWrapper>
     </FooterContainer>
   );

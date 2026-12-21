@@ -1,20 +1,18 @@
-import React from "react";
+import React, { useRef } from "react";
 import styled from "styled-components";
-import { useRef } from "react";
 import emailjs from "@emailjs/browser";
 import { Snackbar } from "@mui/material";
 import Alert from "@mui/material/Alert";
+import Reveal from "../../utils/Reveal";
 
-const Container = styled.div`
+const Container = styled.section`
   display: flex;
   flex-direction: column;
   justify-content: center;
   position: relative;
   z-index: 1;
   align-items: center;
-  @media (max-width: 960px) {
-    padding: 0px;
-  }
+  padding: 48px 24px 96px;
 `;
 
 const Wrapper = styled.div`
@@ -24,134 +22,46 @@ const Wrapper = styled.div`
   align-items: center;
   flex-direction: column;
   width: 100%;
-  max-width: 1350px;
-  padding: 0px 0px 80px 0px;
-  gap: 12px;
-  @media (max-width: 960px) {
-    flex-direction: column;
-  }
+  max-width: 1200px;
+  gap: 14px;
 `;
 
-const Title = styled.div`
-  font-size: 42px;
-  text-align: center;
+const Eyebrow = styled.span`
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
   font-weight: 600;
-  margin-top: 20px;
-  color: ${({ theme }) => theme.text_primary};
-  @media (max-width: 768px) {
-    margin-top: 12px;
-    font-size: 32px;
-  }
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: ${({ theme }) => theme.accent};
 `;
 
-const Desc = styled.div`
-  font-size: 18px;
+const Title = styled.h2`
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: ${({ theme }) => theme.text_primary};
+`;
+
+const Desc = styled.p`
+  font-size: 1.05rem;
   text-align: center;
   max-width: 600px;
+  line-height: 1.65;
   color: ${({ theme }) => theme.text_secondary};
-  @media (max-width: 768px) {
-    margin-top: 12px;
-    font-size: 16px;
-  }
-`;
-
-
-
-const ContactTitle = styled.div`
-  font-size: 24px;
-  margin-bottom: 6px;
-  font-weight: 600;
-  color: ${({ theme }) => theme.text_primary};
-`;
-
-const ContactInput = styled.input`
-  flex: 1;
-  background-color: transparent;
-  border: 1px solid ${({ theme }) => theme.text_secondary};
-  outline: none;
-  font-size: 18px;
-  color: ${({ theme }) => theme.text_primary};
-  border-radius: 12px;
-  padding: 12px 16px;
-  &:focus {
-    border: 1px solid ${({ theme }) => theme.primary};
-  }
-`;
-
-const ContactInputMessage = styled.textarea`
-  flex: 1;
-  background-color: transparent;
-  border: 1px solid ${({ theme }) => theme.text_secondary};
-  outline: none;
-  font-size: 18px;
-  color: ${({ theme }) => theme.text_primary};
-  border-radius: 12px;
-  padding: 12px 16px;
-  &:focus {
-    border: 1px solid ${({ theme }) => theme.primary};
-  }
-`;
-
-const ContactButton = styled.input`
-  width: 100%;
-  text-decoration: none;
-  text-align: center;
-  background: hsla(271, 100%, 50%, 1);
-  background: linear-gradient(
-    225deg,
-    hsla(271, 100%, 50%, 1) 0%,
-    hsla(294, 100%, 50%, 1) 100%
-  );
-  background: -moz-linear-gradient(
-    225deg,
-    hsla(271, 100%, 50%, 1) 0%,
-    hsla(294, 100%, 50%, 1) 100%
-  );
-  background: -webkit-linear-gradient(
-    225deg,
-    hsla(271, 100%, 50%, 1) 0%,
-    hsla(294, 100%, 50%, 1) 100%
-  );
-  padding: 13px 16px;
-  margin-top: 2px;
-  border-radius: 12px;
-  border: none;
-  color: ${({ theme }) => theme.text_primary};
-  font-size: 18px;
-  font-weight: 600;
 `;
 
 const FlexBox = styled.div`
   display: flex;
   width: 100%;
-  gap: 32px;
+  gap: 28px;
   justify-content: center;
   align-items: stretch;
   margin-top: 28px;
   @media (max-width: 960px) {
     flex-direction: column;
-    gap: 16px;
-    margin-top: 16px;
-  }
-`;
-
-const MapContainer = styled.div`
-  flex: 1;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  @media (max-width: 960px) {
-    width: 90%;
-    margin-left: 20px;
-    margin-right: 20px;
-    order: 1;
-  }
-  iframe {
-    width: 100%;
-    height: 100%;
-    min-height: 300px;
-    border-radius: 16px;
-    border: none;
+    gap: 20px;
   }
 `;
 
@@ -159,30 +69,101 @@ const FormContainer = styled.div`
   flex: 1;
   display: flex;
   justify-content: center;
-  align-items: center;
-  @media (max-width: 960px) {
-    width: 100%;
-    order: 2;
-  }
+  align-items: stretch;
 `;
 
 const ContactForm = styled.form`
   width: 100%;
-  max-width: 600px;
   display: flex;
   flex-direction: column;
-  background-color: ${({ theme }) => theme.card};
-  padding: 32px;
-  border-radius: 16px;
-  box-shadow: rgba(23, 92, 230, 0.15) 0px 4px 24px;
-  gap: 12px;
-  @media (max-width: 960px) {
-    padding: 24px;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 28px;
+  border-radius: 18px;
+  gap: 14px;
+`;
+
+const ContactTitle = styled.h3`
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.35rem;
+  margin-bottom: 4px;
+  font-weight: 600;
+  color: ${({ theme }) => theme.text_primary};
+`;
+
+const ContactInput = styled.input`
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  outline: none;
+  font-size: 0.95rem;
+  color: ${({ theme }) => theme.text_primary};
+  border-radius: 12px;
+  padding: 13px 16px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  &:focus {
+    border-color: ${({ theme }) => theme.accent};
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+`;
+
+const ContactInputMessage = styled.textarea`
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  outline: none;
+  font-size: 0.95rem;
+  color: ${({ theme }) => theme.text_primary};
+  border-radius: 12px;
+  padding: 13px 16px;
+  resize: vertical;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  &:focus {
+    border-color: ${({ theme }) => theme.accent};
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+`;
+
+const ContactButton = styled.button`
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%);
+  padding: 14px 18px;
+  margin-top: 4px;
+  border-radius: 12px;
+  border: none;
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(124, 58, 237, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(124, 58, 237, 0.45);
+  }
+`;
+
+const MapContainer = styled.div`
+  flex: 1;
+  display: flex;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  min-height: 360px;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    border: none;
+    filter: invert(90%) hue-rotate(180deg) contrast(95%);
   }
 `;
 
 const Contact = () => {
-  //hooks
   const [open, setOpen] = React.useState(false);
   const form = useRef();
 
@@ -196,7 +177,7 @@ const Contact = () => {
         "9B95k03d8WJkPErDr"
       )
       .then(
-        (result) => {
+        () => {
           setOpen(true);
           form.current.reset();
         },
@@ -207,27 +188,30 @@ const Contact = () => {
   };
 
   return (
-    <Container>
+    <Container id="contact">
       <Wrapper>
-        <Title>Contact</Title>
-        <Desc>
-          Feel free to reach out to me for any questions or opportunities!
-        </Desc>
+        <Reveal>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '12px' }}>
+            <Eyebrow>Get In Touch</Eyebrow>
+            <Title>Contact</Title>
+            <Desc>
+              Feel free to reach out for research collaborations, engineering roles, or project inquiries.
+            </Desc>
+          </div>
+        </Reveal>
+
         <FlexBox>
           <FormContainer>
             <ContactForm ref={form} onSubmit={handleSubmit}>
-              <ContactTitle>Email Me 🚀</ContactTitle>
-              <ContactInput placeholder="Your Email" name="from_email" />
-              <ContactInput placeholder="Your Name" name="from_name" />
-              <ContactInput placeholder="Subject" name="subject" />
-              <ContactInputMessage
-                placeholder="Message"
-                rows="4"
-                name="message"
-              />
-              <ContactButton type="submit" value=" Send message" />
+              <ContactTitle>Send a Message</ContactTitle>
+              <ContactInput placeholder="Your Email" name="from_email" type="email" required />
+              <ContactInput placeholder="Your Name" name="from_name" required />
+              <ContactInput placeholder="Subject" name="subject" required />
+              <ContactInputMessage placeholder="Message" rows="4" name="message" required />
+              <ContactButton type="submit">Send Message</ContactButton>
             </ContactForm>
           </FormContainer>
+
           <MapContainer>
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1292.6528445731983!2d85.17296534233694!3d25.620840298710416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1755610081993!5m2!1sen!2sin"
@@ -235,30 +219,13 @@ const Contact = () => {
               allowFullScreen=""
               referrerPolicy="no-referrer-when-downgrade"
               title="Location Map"
-            ></iframe>
+            />
           </MapContainer>
         </FlexBox>
-        <Snackbar
-          open={open}
-          autoHideDuration={6000}
-          onClose={() => setOpen(false)}
-          message="Email sent successfully!"
-          severity="success"
-          variant="filled"
-        />
-        <Snackbar
-          open={open}
-          autoHideDuration={6000}
-          onClose={() => setOpen(false)}
-        >
-          <Alert
-            onClose={() => setOpen(false)}
-            severity="success"
-            variant="filled"
-            sx={{ width: 700 }}
-          >
-            Your Email was sent successfully and Harsha will contact you soon
-            👍🏻👍🏻👍🏻 !
+
+        <Snackbar open={open} autoHideDuration={6000} onClose={() => setOpen(false)}>
+          <Alert onClose={() => setOpen(false)} severity="success" variant="filled">
+            Your email was sent successfully — Harsha will get back to you soon!
           </Alert>
         </Snackbar>
       </Wrapper>

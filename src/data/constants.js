@@ -20,6 +20,10 @@ import drow from '../images/drow.png'
 import agri from '../images/agri.png'
 import mov from '../images/mov.png'
 import rev from '../images/rev.png'
+import veritas from '../images/veritas.png'
+import fitness from '../images/fitness.png'
+import researchos from '../images/researchos.png'
+import soundcache from '../images/soundcache.png'
 
 export const Bio = {
   name: "Harshavardhan",
@@ -40,48 +44,48 @@ export const Bio = {
   twitter: "..",
   insta: "",
   facebook: "",
-  mail:"mailto: kakarlaharshavardhan@gmail.com"
+  mail: "mailto: kakarlaharshavardhan@gmail.com"
 };
 
 export const skills = [
   {
-    title:"Programming Languages",
-    skills:[
+    title: "Programming Languages",
+    skills: [
       {
         name: "C",
         image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/c/c-original.svg",
       },
       {
-        name:"C++",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/cplusplus/cplusplus-original.svg",
+        name: "C++",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/cplusplus/cplusplus-original.svg",
       },
       {
-        name:"Java",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/java/java-original-wordmark.svg",
+        name: "Java",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/java/java-original-wordmark.svg",
       },
       {
-        name:"Python",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/python/python-original.svg",
+        name: "Python",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/python/python-original.svg",
       },
       {
-        name:"Javascript",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/javascript/javascript-original.svg",
-      },
-       {
-        name:"R",
-        image:"https://github.com/devicons/devicon/blob/ca28c779441053191ff11710fe24a9e6c23690d6/icons/r/r-plain.svg"
+        name: "Javascript",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/javascript/javascript-original.svg",
       },
       {
-        name:"Matlab",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/matlab/matlab-original.svg"
+        name: "R",
+        image: "https://github.com/devicons/devicon/blob/ca28c779441053191ff11710fe24a9e6c23690d6/icons/r/r-plain.svg"
       },
       {
-        name:"Solidity",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/solidity/solidity-original.svg",
+        name: "Matlab",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/matlab/matlab-original.svg"
       },
       {
-        name:"Bash",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/bash/bash-original.svg",
+        name: "Solidity",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/solidity/solidity-original.svg",
+      },
+      {
+        name: "Bash",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/bash/bash-original.svg",
       },
     ]
   },
@@ -118,8 +122,8 @@ export const skills = [
           "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png",
       },
       {
-        name:"Tailwind",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/tailwindcss/tailwindcss-original.svg",
+        name: "Tailwind",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/tailwindcss/tailwindcss-original.svg",
       },
       {
         name: "Material UI",
@@ -166,35 +170,35 @@ export const skills = [
     ],
   },
   {
-    title:"Libraries",
-    skills:[
+    title: "Libraries",
+    skills: [
       {
-        name:"Numpy",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/numpy/numpy-original.svg",
+        name: "Numpy",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/numpy/numpy-original.svg",
       },
       {
-        name:"Pandas",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/pandas/pandas-original.svg",
+        name: "Pandas",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/pandas/pandas-original.svg",
       },
       {
-        name:"Matplotlib",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/matplotlib/matplotlib-original.svg",
+        name: "Matplotlib",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/matplotlib/matplotlib-original.svg",
       },
       {
-        name:"Seaborn",
-        image:"",
+        name: "Seaborn",
+        image: "",
       },
       {
-        name:"Scikit-Learn",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/scikitlearn/scikitlearn-original.svg",
+        name: "Scikit-Learn",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/scikitlearn/scikitlearn-original.svg",
       },
       {
-        name:"Open CV",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/opencv/opencv-original.svg",
+        name: "Open CV",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/opencv/opencv-original.svg",
       },
       {
-        name:"BeautifulSoup",
-        image:"",
+        name: "BeautifulSoup",
+        image: "",
       },
     ]
   },
@@ -203,7 +207,7 @@ export const skills = [
     skills: [
       {
         name: "Git",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/git/git-original.svg",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/git/git-original.svg",
       },
       {
         name: "GitHub",
@@ -211,12 +215,12 @@ export const skills = [
           "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
       },
       {
-        name:"Power BI",
-        image:"",
+        name: "Power BI",
+        image: "",
       },
       {
-        name:"LaTex",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/latex/latex-original.svg",
+        name: "LaTex",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/latex/latex-original.svg",
       },
       {
         name: "Docker",
@@ -234,16 +238,16 @@ export const skills = [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519",
       },
       {
-        name:"Jupyter",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/jupyter/jupyter-original-wordmark.svg",
+        name: "Jupyter",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/jupyter/jupyter-original-wordmark.svg",
       },
       {
         name: "Postman",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/postman/postman-original.svg",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/postman/postman-original.svg",
       },
       {
         name: "Figma",
-        image:"https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/figma/figma-original.svg",
+        image: "https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/figma/figma-original.svg",
       },
     ],
   },
@@ -324,52 +328,64 @@ export const education = [
 
 export const projects = [
   {
-    id: 30,
-    title: "EchoTrail",
-    date: "Nov 2026",
+    id: 34,
+    title: "Veritas — Autonomous Warehouse Auditor",
+    date: "Dec 2026",
     description:
-      "EchoTrail is a modern web application built with JavaScript, designed to provide an interactive and engaging user experience.",
+      "Veritas is an autonomous warehouse inventory auditing system powered by ROS 2, robotics simulation, and live computer vision perception. Tracks AMR navigation poses, detects shelf discrepancies in real time, and exports audit reports.",
+    image: veritas,
+    tags: ["Python", "ROS 2", "Robotics", "Robotics Simulation", "Computer Vision", "Automation"],
+    category: "machine learning",
+    github: "https://github.com/HarshavardhanKakarla/Veritas",
+    webapp: "https://veritas-one-alpha.vercel.app"
+  },
+  {
+    id: 33,
+    title: "Fitness Monitor — AI Form & Rep Tracker",
+    date: "Dec 2026",
+    description:
+      "A production-level real-time AI fitness monitoring application using webcam pose estimation to classify exercises (squats, pushups, pullups), count repetitions, score movement form, and log workout analytics.",
+    image: fitness,
+    tags: ["Python", "OpenCV", "Pose Estimation", "Docker", "Computer Vision", "Analytics"],
+    category: "machine learning",
+    github: "https://github.com/HarshavardhanKakarla/Fitness-Monitor",
+    webapp: "https://fitness-monitor-nzp3.onrender.com/"
+  },
+  {
+    id: 32,
+    title: "ResearchOS — Production RAG Assistant",
+    date: "Dec 2026",
+    description:
+      "A production-grade RAG research assistant deployed on AWS EC2. Upload research papers (PDF, TXT, Markdown), ask focused questions, and receive structured, source-grounded answers with traceable citations and evaluation metrics.",
+    image: researchos,
+    tags: ["Python", "LLM", "RAG", "AWS EC2", "Embeddings", "Evaluation"],
+    category: "machine learning",
+    github: "https://github.com/HarshavardhanKakarla/ResearchOS",
+    webapp: "https://researchos-elgk.onrender.com/"
+  },
+  {
+    id: 31,
+    title: "StrideAI — Running Biomechanics Platform",
+    date: "Dec 2026",
+    description:
+      "AI-powered running biomechanics and gait analysis mobile platform built with React Native. Analyzes athlete running form, cadence, and stride metrics to deliver actionable performance insights.",
     image: "",
-    tags: ["JavaScript", "React", "Node.js", "Express.js"],
+    tags: ["React Native", "JavaScript", "Biomechanics", "SportsTech", "DeepTech", "Mobile UI"],
     category: "web app",
-    github: "https://github.com/HarshavardhanKakarla/EchoTrail",
+    github: "https://github.com/HarshavardhanKakarla/stride_AI",
     webapp: ""
   },
   {
     id: 29,
-    title: "SoundCache",
+    title: "SoundCache — Spatial Audio Geocaching",
     date: "Nov 2026",
     description:
-      "SoundCache is a location-based audio storytelling platform where users attach voice notes, memories, confessions, folklore, and soundscapes to real-world GPS coordinates. Features geospatial analysis and mobile-first design with React Native.",
-    image: "",
-    tags: ["React Native", "Node.js", "REST API", "Geolocation", "Mobile Development", "React Router"],
+      "SoundCache is a location-based audio storytelling platform where users attach voice notes, memories, confessions, folklore, and soundscapes to real-world GPS coordinates with a 30m geofence radar.",
+    image: soundcache,
+    tags: ["JavaScript", "React Native", "Node.js", "REST API", "Geolocation", "Leaflet"],
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/SoundCache",
     webapp: "https://soundcache.onrender.com/"
-  },
-  {
-    id: 28,
-    title: "Fitness Monitoring System",
-    date: "Nov 2026",
-    description:
-      "Real-time AI fitness analyzer that uses webcam pose estimation to classify exercises, count repetitions, assess squat form, and track workout sessions. Built with computer vision and sports technology principles.",
-    image: "",
-    tags: ["Python", "OpenCV", "Computer Vision", "Pose Estimation", "NumPy", "Streamlit"],
-    category: "machine learning",
-    github: "https://github.com/HarshavardhanKakarla/Fitness-Monitoring",
-    webapp: ""
-  },
-  {
-    id: 27,
-    title: "Research Buddy",
-    date: "Nov 2026",
-    description:
-      "A source-grounded research assistant prototype for asking questions about papers, with structured answers and citations. Uses RAG pipeline with Pinecone vector database for semantic search over research papers.",
-    image: "",
-    tags: ["Python", "LLM", "RAG", "Pinecone", "Embeddings", "Vector Database"],
-    category: "machine learning",
-    github: "https://github.com/HarshavardhanKakarla/Research-Buddy",
-    webapp: ""
   },
   {
     id: 26,
@@ -396,42 +412,18 @@ export const projects = [
     webapp: "https://teamtrack-gamma.vercel.app/log-in"
   },
   {
-    id: 24,
-    title: "Parlance",
-    date: "Sep 2026",
-    description:
-      "Parlance is a Python-based application for language processing and communication enhancement.",
-    image: "",
-    tags: ["Python"],
-    category: "others",
-    github: "https://github.com/HarshavardhanKakarla/Parlance",
-    webapp: ""
-  },
-  {
-    id: 23,
-    title: "Finance Dashboard Backend",
-    date: "Apr 2026",
-    description:
-      "A backend system for a finance dashboard application. Manages users, financial records, role-based access control, and provides summary analytics for financial data visualization.",
-    image: "",
-    tags: ["JavaScript", "Node.js", "Express.js", "REST API", "Authentication", "RBAC"],
-    category: "web app",
-    github: "https://github.com/HarshavardhanKakarla/finance-backend",
-    webapp: ""
-  },
-  {
     "id": 12,
-  "title": "Real-Time Drowsiness Detection System",
-  "date": "Feb 2025",
-  "description":
-    "Built a real-time drowsiness detection system using OpenCV and deep learning, capable of monitoring eye aspect ratio and alerting users when signs of fatigue are detected during driving.",
-  "image": drow,
-  "tags": [
-    "Python", "OpenCV", "NumPy", "Dlib", "Scikit-learn", "Streamlit", "Deep Learning"
-  ],
-  "category": "machine learning",
-  "github": "https://github.com/HarshavardhanKakarla/Drowsiness-Detection",
-  "webapp": ""
+    "title": "Real-Time Drowsiness Detection System",
+    "date": "Feb 2025",
+    "description":
+      "Built a real-time drowsiness detection system using OpenCV and deep learning, capable of monitoring eye aspect ratio and alerting users when signs of fatigue are detected during driving.",
+    "image": drow,
+    "tags": [
+      "Python", "OpenCV", "NumPy", "Dlib", "Scikit-learn", "Streamlit", "Deep Learning"
+    ],
+    "category": "machine learning",
+    "github": "https://github.com/HarshavardhanKakarla/Drowsiness-Detection",
+    "webapp": "https://driver-monitoring-system-nvn6.onrender.com/"
   },
   {
     id: 9,
@@ -439,7 +431,7 @@ export const projects = [
     date: "Oct 2024 - Dec 2024",
     description:
       "The Cloud-Based Task Manager is a web application designed to streamline team task management. Built using the MERN stack, this platform provides a user-friendly interface for efficient task assignment, tracking, and collaboration. The application caters to administrators and regular users, offering comprehensive features to enhance productivity and organization.",
-    image:taskme,
+    image: taskme,
     tags: [
       "React Js",
       "MongoDb",
@@ -458,19 +450,19 @@ export const projects = [
     date: "Dec 2024",
     description:
       "AgriDetect is a deep learning-based system designed to identify plant diseases from leaf images. The project leverages convolutional neural networks (CNNs) to classify and detect diseases, helping farmers and researchers take timely action to protect crops. The application integrates a web interface for uploading plant images, processes them using a trained model, and provides accurate predictions of plant health conditions.",
-    image:agri,
+    image: agri,
     tags: ["Python", "TensorFlow", "Keras", "Flask", "HTML", "CSS", "Deep Learning"],
     category: "machine learning",
     github: "https://github.com/HarshavardhanKakarla/AgriDetect",
     webapp: ""
-},
-   {
+  },
+  {
     id: 13,
     title: "Music Recommendation Sytem",
     date: "Dec 2024",
     description:
       "The Music Recommendation System is designed to suggest personalized music recommendations based on user preferences and listening history. The project leverages machine learning techniques, particularly convolutional neural networks (CNNs), to analyze and predict user preferences for various music tracks",
-    image:musrec,
+    image: musrec,
     tags: ["Python", "Pandas", "Natural Language ToolKit", "Streamlit", "Pickle", "Jupyter"],
     category: "machine learning",
     github: "https://github.com/HarshavardhanKakarla/Music_Recommendation_System",
@@ -492,25 +484,25 @@ export const projects = [
     webapp: "",
   },
   {
-  id: 22,
-  title: "Movie Sentiment Analysis",
-  date: "Jan 2026",
-  description:
-    "Movie Sentiment Analysis is a machine learning project designed to classify IMDb movie reviews as positive or negative. Using the IMDb dataset of 50,000 reviews (25,000 for training and 25,000 for testing), the system applies text preprocessing and machine learning techniques to analyze sentiment. The project leverages models built with scikit-learn and NLTK, supported by exploratory Jupyter notebooks, and provides a framework for experimenting with improvements in sentiment classification.",
-  image: rev,
-  tags: ["Python", "Jupyter Notebook", "NumPy", "Pandas", "Scikit-learn", "NLTK", "Matplotlib", "Machine Learning"],
-  category: "machine learning",
-  github: "https://github.com/HarshavardhanKakarla/Movie_Sentiment_Analysis",
-  webapp: "https://moviereviewanalysi-7u8nr6x2dck6nhuenyl57b.streamlit.app/"
-},
+    id: 22,
+    title: "Movie Sentiment Analysis",
+    date: "Jan 2026",
+    description:
+      "Movie Sentiment Analysis is a machine learning project designed to classify IMDb movie reviews as positive or negative. Using the IMDb dataset of 50,000 reviews (25,000 for training and 25,000 for testing), the system applies text preprocessing and machine learning techniques to analyze sentiment. The project leverages models built with scikit-learn and NLTK, supported by exploratory Jupyter notebooks, and provides a framework for experimenting with improvements in sentiment classification.",
+    image: rev,
+    tags: ["Python", "Jupyter Notebook", "NumPy", "Pandas", "Scikit-learn", "NLTK", "Matplotlib", "Machine Learning"],
+    category: "machine learning",
+    github: "https://github.com/HarshavardhanKakarla/Movie_Sentiment_Analysis",
+    webapp: "https://moviereviewanalysi-7u8nr6x2dck6nhuenyl57b.streamlit.app/"
+  },
   {
     id: 0,
     title: "Tomato",
     date: "Jul 2024 - Aug 2024",
     description:
       "Developed a full-stack web application that allows users to search for food online and order food of their favorite taste on demand. Implemented and made responsive user interface with React JS that provides users with a seamless experience across all devices. Practiced agile methodologies to optimize team efficiency and communication.",
-    image:food,
-    tags: ["React Js", "MongoDb", "Node Js", "Express Js", "Redux","React-Router"],
+    image: food,
+    tags: ["React Js", "MongoDb", "Node Js", "Express Js", "Redux", "React-Router"],
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/Food-del",
     webapp: "https://food-del-mu-seven.vercel.app",
@@ -530,17 +522,17 @@ export const projects = [
     ],*/
   },
   {
-  id: 21,
-  title: "Movie Recommendation System",
-  date: "Jan 2026",
-  description:
-    "It is a content-based movie recommendation system that uses cosine similarity over engineered feature vectors (such as genres, keywords, and cast/crew metadata) to suggest titles similar to a selected movie. It preprocesses a curated movie dataset, builds a similarity matrix, and serves fast, relevant recommendations. The app includes a simple interface to search movies and displays suggested titles along with posters fetched via an external API.",
-  image: mov,
-  tags: ["Python", "Jupyter Notebook", "Scikit-learn", "Pandas", "NumPy", "Flask", "Machine Learning"],
-  category: "machine learning",
-  github: "https://github.com/HarshavardhanKakarla/Movie-Recommendation-System",
-  webapp: "https://movie-recommendation-system-mesyvnqbwewfiv6bcxtp95.streamlit.app/"
-},
+    id: 21,
+    title: "Movie Recommendation System",
+    date: "Jan 2026",
+    description:
+      "It is a content-based movie recommendation system that uses cosine similarity over engineered feature vectors (such as genres, keywords, and cast/crew metadata) to suggest titles similar to a selected movie. It preprocesses a curated movie dataset, builds a similarity matrix, and serves fast, relevant recommendations. The app includes a simple interface to search movies and displays suggested titles along with posters fetched via an external API.",
+    image: mov,
+    tags: ["Python", "Jupyter Notebook", "Scikit-learn", "Pandas", "NumPy", "Flask", "Machine Learning"],
+    category: "machine learning",
+    github: "https://github.com/HarshavardhanKakarla/Movie-Recommendation-System",
+    webapp: "https://movie-recommendation-system-mesyvnqbwewfiv6bcxtp95.streamlit.app/"
+  },
   {
     id: 12,
     title: "Eye-Controlled Mouse Using OpenCV",
@@ -562,8 +554,8 @@ export const projects = [
     date: "Jul 2025",
     description:
       "classic arcade-style games built in Python, featuring graphical interfaces, keyboard interaction, scoring systems, and responsive menus.",
-    image:race,
-    tags: ["Python","Pygame", "UI/UX", "Docker", "Game Development" ],
+    image: race,
+    tags: ["Python", "Pygame", "UI/UX", "Docker", "Game Development"],
     category: "others",
     github: "https://github.com/HarshavardhanKakarla/Gaming-python/",
     webapp: " --",
@@ -574,8 +566,8 @@ export const projects = [
     date: "Jul 2025",
     description:
       "classic arcade-style game breaking all the bricks using a bouncing ball and paddle. Built in Python, featuring graphical interfaces, keyboard interaction, scoring systems, and responsive menus.",
-    image:brick,
-    tags: ["Python","Pygame", "UI/UX", "Game Development" ],
+    image: brick,
+    tags: ["Python", "Pygame", "UI/UX", "Game Development"],
     category: "others",
     github: "https://github.com/HarshavardhanKakarla/Gaming-python/tree/main/Brick%20Breaker",
     webapp: " --",
@@ -586,8 +578,8 @@ export const projects = [
     date: "May 2024 - Jun 2024",
     description:
       "Designed and developed the Go-on-Wheels, a platform that is useful for renting car online application. It is a fully functional and a responsive frontend website. The details used for rental are sent to the owners email as form that consists the required details that are asked for online car rental. ",
-    image:goon,
-    tags: ["HTML","CSS","Javascript","Responsive","Car-rental"],
+    image: goon,
+    tags: ["HTML", "CSS", "Javascript", "Responsive", "Car-rental"],
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/Go-on-Wheels",
     webapp: " https://harshavardhankakarla.github.io/Go-on-Wheels/",
@@ -598,8 +590,8 @@ export const projects = [
     date: "Jul 2025",
     description:
       "classic arcade-style game to improve vocabulary along with improving reaction time. Built in Python, featuring graphical interfaces, keyboard interaction, scoring systems, and responsive menus.",
-    image:word,
-    tags: ["Python","Pygame","Docker", "UI/UX", "Game Development" ],
+    image: word,
+    tags: ["Python", "Pygame", "Docker", "UI/UX", "Game Development"],
     category: "others",
     github: "https://github.com/HarshavardhanKakarla/Gaming-python/tree/main/Word%20Unscrambler",
     webapp: " --",
@@ -623,8 +615,8 @@ export const projects = [
     date: "Jun 2024",
     description:
       "Designed and developed the Cryptex, a platform for crypto trading of different cryptocurrencies using Tailwind CSS. In this project ideas like horizontal in & out animation on vertical scroll, bento grid are used. This project is responsive design.",
-    image:cryptex,
-    tags: ["React Js","Tailwind CSS", "Crypto","HTML","CSS","Javascript","Responsive",],
+    image: cryptex,
+    tags: ["React Js", "Tailwind CSS", "Crypto", "HTML", "CSS", "Javascript", "Responsive",],
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/Cryptex",
     webapp: " https://harshavardhankakarla.github.io/Cryptex/",
@@ -635,8 +627,8 @@ export const projects = [
     date: "Aug 2023 - Sep 2023",
     description:
       "The Blend Learn Education App is crafted to revolutionize the way students engage with learning. Designed with a user-first approach, our app offers an intuitive and immersive educational experience, making knowledge accessible to everyone, anywhere. By blending modern design aesthetics with seamless functionality, BlueLearn ensures that students not only learn efficiently but also enjoy the process.",
-    image:bl,
-    tags: ["Figma","User Interface","User Experience", "Prototyping"],
+    image: bl,
+    tags: ["Figma", "User Interface", "User Experience", "Prototyping"],
     category: "designs",
     github: "https://www.figma.com/design/G6Ji9MygUYpAsVzlRDBEOX/GDSC?node-id=0-1&t=nmHGDPQqzvhsrMaJ-1",
     webapp: "https://www.figma.com/design/G6Ji9MygUYpAsVzlRDBEOX/GDSC?node-id=0-1&t=nmHGDPQqzvhsrMaJ-1",
@@ -647,8 +639,8 @@ export const projects = [
     date: "Jan 2024 - Feb 2024",
     description:
       "The Uber Clone design project is a testament to my capability in creating intuitive and user-friendly mobile applications. Leveraging the powerful features of Figma, I have crafted a sleek and modern ride-hailing app that mirrors the efficiency and functionality of Uber.",
-    image:uber,
-    tags: ["Figma","User Interface","User Experience"],
+    image: uber,
+    tags: ["Figma", "User Interface", "User Experience"],
     category: "designs",
     github: "https://www.figma.com/design/mlbrWFGmp01TuASs1Qly7h/Uber?node-id=0-1&t=E8uxk9V4UwC0eMf9-1",
     webapp: "https://www.figma.com/design/mlbrWFGmp01TuASs1Qly7h/Uber?node-id=0-1&t=E8uxk9V4UwC0eMf9-1",
@@ -659,11 +651,11 @@ export const projects = [
     date: "Feb 2024 - Mar 2024",
     description:
       "The Real Estate Web Design project showcases my ability to create visually compelling and user-centric websites using Figma. This design focuses on enhancing the property browsing experience, making it seamless and enjoyable for users looking to buy, sell, or rent properties.",
-    image:restate,
-    tags: ["Figma","User Interface","User Experience"],
+    image: restate,
+    tags: ["Figma", "User Interface", "User Experience"],
     category: "designs",
     github: "https://www.figma.com/design/WRSAmz9zred7az82MM9Ux8/Real--Estate-Home-page?node-id=0-1&t=bY7YitTRUjj58mIz-1",
-    webapp:"https://www.figma.com/design/WRSAmz9zred7az82MM9Ux8/Real--Estate-Home-page?node-id=0-1&t=bY7YitTRUjj58mIz-1", 
+    webapp: "https://www.figma.com/design/WRSAmz9zred7az82MM9Ux8/Real--Estate-Home-page?node-id=0-1&t=bY7YitTRUjj58mIz-1",
   },
   {
     id: 5,
@@ -671,7 +663,7 @@ export const projects = [
     date: "Jun 2024",
     description:
       " A Todo Web App made with React JS, Redux, and Tailwind CSS.It has a search bar where users can search for a particular task.",
-    image:itask,
+    image: itask,
     tags: ["React Js", "Local Storage", "Tailwind CSS", "Vite react"],
     category: "web app",
     github: "https://github.com/HarshavardhanKakarla/iTask",
@@ -684,13 +676,13 @@ export const projects = [
     date: "Jul 2024",
     description:
       "This web application facilitates the digitalization of the hospitality process for group accommodation. It allows users to upload two CSV files containing group information and hostel information to efficiently allocate rooms in hostels while ensuring group members with the same ID stay together and adhere to hostel capacities and gender-specific accommodations.",
-    image:"",
-    tags: ["Python","HTML","CSS","Flask","Pandas"],
+    image: "",
+    tags: ["Python", "HTML", "CSS", "Flask", "Pandas"],
     category: "others",
     github: "https://github.com/HarshavardhanKakarla/Hospitality-Process-Digitally",
     webapp: " --",
   },
-   
+
 ];
 
 export const certifications = [
@@ -706,20 +698,20 @@ export const certifications = [
   {
     id: 1,
     title: "Introduction to ML on AWS",
-    organisation:"United Latino Students Association",
+    organisation: "United Latino Students Association",
     date: "Oct 2024",
-    image:aws,
-    tags: ["Python", "Machine Learning","Data Processing", "Data Analysis", "Amazon Web Services"
+    image: aws,
+    tags: ["Python", "Machine Learning", "Data Processing", "Data Analysis", "Amazon Web Services"
     ],
   },
   {
     id: 2,
     title: "Generative AI",
-    organisation:"Google Cloud Skill Boost",
+    organisation: "Google Cloud Skill Boost",
     date: "Sep 2023",
-    image:gen,
-    tags: ["Python", "Artificial Intelligence", "Algorithms", 
+    image: gen,
+    tags: ["Python", "Artificial Intelligence", "Algorithms",
     ],
   },
-  
+
 ]

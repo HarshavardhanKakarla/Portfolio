@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Portfolio/static/css/main.bf538fe7.css",
-    "main.js": "/Portfolio/static/js/main.e1e7ef00.js",
+    "main.css": "/Portfolio/static/css/main.8881e6b8.css",
+    "main.js": "/Portfolio/static/js/main.6db61ef0.js",
     "static/media/food.png": "/Portfolio/static/media/food.2cd3ad4824d8f6ab39a8.png",
     "static/media/agri.png": "/Portfolio/static/media/agri.a721161260edff12c833.png",
     "static/media/musicrecom.png": "/Portfolio/static/media/musicrecom.593de3973e2548a55d06.png",
@@ -14,22 +14,26 @@
     "static/media/uber.png": "/Portfolio/static/media/uber.25f5dc06563debefb30b.png",
     "static/media/logo512.png": "/Portfolio/static/media/logo512.30b59b81e2369fe16cf7.png",
     "static/media/c1.jpg": "/Portfolio/static/media/c1.4da019191280af9071cb.jpg",
+    "static/media/fitness.png": "/Portfolio/static/media/fitness.e6a6473aeee2e634f2a5.png",
     "static/media/cryp.png": "/Portfolio/static/media/cryp.db4505fafd31df4540b1.png",
+    "static/media/soundcache.png": "/Portfolio/static/media/soundcache.63870e8c5a987ab02fed.png",
     "static/media/iitk.jpg": "/Portfolio/static/media/iitk.b5d612f4720cccc13931.jpg",
     "static/media/taskme.png": "/Portfolio/static/media/taskme.ad0d629033ac2ec2d803.png",
+    "static/media/researchos.png": "/Portfolio/static/media/researchos.03ea2e5769fffb790c3f.png",
     "static/media/bl.png": "/Portfolio/static/media/bl.a2d79a3787b25fc98087.png",
     "static/media/race.png": "/Portfolio/static/media/race.ee5a6ba7e4feed9c0e68.png",
+    "static/media/veritas.png": "/Portfolio/static/media/veritas.a7c2e47de21a124ce374.png",
     "static/media/rev.png": "/Portfolio/static/media/rev.c5c8983012d07b64c01d.png",
     "static/media/todo.png": "/Portfolio/static/media/todo.304e2ffe285c00c1d0a3.png",
     "static/media/word.png": "/Portfolio/static/media/word.4b09eb606529e3a34ecc.png",
     "static/media/clg.jpg": "/Portfolio/static/media/clg.135d20f58049f0f7a1d3.jpg",
     "static/media/brick.png": "/Portfolio/static/media/brick.d66e998c22f14a8d23b7.png",
     "index.html": "/Portfolio/index.html",
-    "main.bf538fe7.css.map": "/Portfolio/static/css/main.bf538fe7.css.map",
-    "main.e1e7ef00.js.map": "/Portfolio/static/js/main.e1e7ef00.js.map"
+    "main.8881e6b8.css.map": "/Portfolio/static/css/main.8881e6b8.css.map",
+    "main.6db61ef0.js.map": "/Portfolio/static/js/main.6db61ef0.js.map"
   },
   "entrypoints": [
-    "static/css/main.bf538fe7.css",
-    "static/js/main.e1e7ef00.js"
+    "static/css/main.8881e6b8.css",
+    "static/js/main.6db61ef0.js"
   ]
 }

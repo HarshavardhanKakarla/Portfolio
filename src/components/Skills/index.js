@@ -63,17 +63,19 @@ const SkillsContainer = styled.div`
 `;
 
 const SkillCard = styled.div`
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.05);
   border-radius: 18px;
   padding: 24px;
+  height: 100%;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 
   &:hover {
     transform: translateY(-4px);
-    border-color: rgba(124, 58, 237, 0.45);
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    border-color: rgba(79, 70, 229, 0.35);
+    box-shadow: 0 16px 36px rgba(79, 70, 229, 0.1);
   }
 `;
 
@@ -92,7 +94,7 @@ const SkillTitle = styled.h3`
     width: 4px;
     height: 18px;
     border-radius: 4px;
-    background: linear-gradient(180deg, #7C3AED, #06B6D4);
+    background: linear-gradient(180deg, #4F46E5, #0284C7);
   }
 `;
 
@@ -105,9 +107,9 @@ const SkillList = styled.div`
 const SkillItem = styled.div`
   font-size: 0.875rem;
   font-weight: 500;
-  color: #E2E8F0;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #1E293B;
+  background: #F8FAFC;
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 10px;
   padding: 8px 13px;
   display: inline-flex;
@@ -116,8 +118,9 @@ const SkillItem = styled.div`
   transition: all 0.2s ease;
 
   &:hover {
-    background: rgba(124, 58, 237, 0.14);
-    border-color: rgba(124, 58, 237, 0.35);
+    background: rgba(79, 70, 229, 0.08);
+    border-color: rgba(79, 70, 229, 0.3);
+    color: #4338CA;
   }
 `;
 

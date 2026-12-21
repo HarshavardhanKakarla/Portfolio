@@ -10,9 +10,10 @@ const isValidUrl = (url) => {
 
 const Card = styled.article`
   position: relative;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.05);
   border-radius: 18px;
   overflow: hidden;
   padding: 18px;
@@ -33,7 +34,7 @@ const Card = styled.article`
     background: linear-gradient(
       115deg,
       transparent 0%,
-      rgba(255, 255, 255, 0.045) 50%,
+      rgba(79, 70, 229, 0.06) 50%,
       transparent 100%
     );
     transition: left 0.65s ease;
@@ -42,8 +43,8 @@ const Card = styled.article`
 
   &:hover {
     transform: translateY(-6px);
-    border-color: rgba(124, 58, 237, 0.5);
-    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45), 0 0 28px rgba(124, 58, 237, 0.14);
+    border-color: rgba(79, 70, 229, 0.38);
+    box-shadow: 0 20px 44px rgba(79, 70, 229, 0.12);
 
     &::before {
       left: 140%;
@@ -57,8 +58,8 @@ const MediaWrapper = styled.div`
   height: 195px;
   border-radius: 12px;
   overflow: hidden;
-  background: #0B1120;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: #F1F5F9;
+  border: 1px solid rgba(15, 23, 42, 0.07);
 `;
 
 const Image = styled.img`
@@ -77,7 +78,7 @@ const Image = styled.img`
 const FallbackBanner = styled.div`
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(124, 58, 237, 0.25) 0%, rgba(6, 182, 212, 0.18) 100%);
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.1) 0%, rgba(2, 132, 199, 0.12) 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -91,17 +92,17 @@ const FallbackBanner = styled.div`
     font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: #38BDF8;
+    color: #0369A1;
     padding: 3px 10px;
     border-radius: 999px;
-    background: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56, 189, 248, 0.25);
+    background: rgba(2, 132, 199, 0.1);
+    border: 1px solid rgba(2, 132, 199, 0.22);
   }
 
   strong {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 1.15rem;
-    color: #F8FAFC;
+    color: #0F172A;
     line-height: 1.3;
   }
 `;
@@ -115,13 +116,14 @@ const LiveBadge = styled.span`
   gap: 6px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(7, 9, 15, 0.85);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(16, 185, 129, 0.45);
-  color: #34D399;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #047857;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.68rem;
   font-weight: 600;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
 
   &::before {
     content: '';
@@ -145,9 +147,9 @@ const Tag = styled.span`
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   font-weight: 500;
-  color: #C4B5FD;
-  background: rgba(124, 58, 237, 0.14);
-  border: 1px solid rgba(124, 58, 237, 0.24);
+  color: #4338CA;
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.18);
   padding: 3px 9px;
   border-radius: 6px;
 `;
@@ -203,7 +205,7 @@ const FooterRow = styled.div`
   justify-content: space-between;
   padding-top: 12px;
   margin-top: auto;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(15, 23, 42, 0.07);
   gap: 10px;
 `;
 
@@ -218,24 +220,25 @@ const IconLink = styled.a`
   align-items: center;
   gap: 5px;
   font-size: 0.8rem;
-  font-weight: 500;
-  color: ${({ primary }) => (primary ? '#38BDF8' : '#CBD5E1')};
+  font-weight: 600;
+  color: ${({ primary }) => (primary ? '#0369A1' : '#334155')};
   text-decoration: none;
   padding: 5px 10px;
   border-radius: 8px;
-  background: ${({ primary }) => (primary ? 'rgba(56, 189, 248, 0.1)' : 'rgba(255, 255, 255, 0.05)')};
-  border: 1px solid ${({ primary }) => (primary ? 'rgba(56, 189, 248, 0.25)' : 'rgba(255, 255, 255, 0.08)')};
+  background: ${({ primary }) => (primary ? 'rgba(2, 132, 199, 0.08)' : '#F8FAFC')};
+  border: 1px solid ${({ primary }) => (primary ? 'rgba(2, 132, 199, 0.22)' : 'rgba(15, 23, 42, 0.1)')};
   transition: all 0.2s ease;
 
   &:hover {
-    background: ${({ primary }) => (primary ? 'rgba(56, 189, 248, 0.2)' : 'rgba(255, 255, 255, 0.12)')};
-    color: #FFFFFF;
+    background: ${({ primary }) => (primary ? 'rgba(2, 132, 199, 0.16)' : '#E2E8F0')};
+    color: #0F172A;
   }
 `;
 
 const DetailsHint = styled.span`
   font-size: 0.78rem;
-  color: ${({ theme }) => theme.text_secondary};
+  font-weight: 500;
+  color: ${({ theme }) => theme.primary};
 `;
 
 const ProjectCards = ({ project, setOpenModal }) => {

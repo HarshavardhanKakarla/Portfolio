@@ -28,9 +28,9 @@ const Wrapper = styled.div`
   max-width: 780px;
   width: 100%;
   border-radius: 20px;
-  background: #0F172A;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.65);
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  box-shadow: 0 25px 70px rgba(15, 23, 42, 0.22);
   color: ${({ theme }) => theme.text_primary};
   padding: 28px;
   display: flex;
@@ -46,9 +46,9 @@ const CloseBtn = styled.button`
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.05);
-  color: #F8FAFC;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  background: #F8FAFC;
+  color: #0F172A;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -56,7 +56,7 @@ const CloseBtn = styled.button`
   transition: all 0.2s ease;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.14);
+    background: #E2E8F0;
   }
 `;
 
@@ -96,11 +96,11 @@ const Tag = styled.span`
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
   font-weight: 500;
-  color: #C4B5FD;
+  color: #4338CA;
   padding: 4px 10px;
   border-radius: 8px;
-  background-color: rgba(124, 58, 237, 0.16);
-  border: 1px solid rgba(124, 58, 237, 0.3);
+  background-color: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.18);
 `;
 
 const Desc = styled.p`
@@ -160,12 +160,12 @@ const Button = styled.a`
   text-align: center;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #FFFFFF;
+  color: ${({ dull }) => (dull ? '#0F172A' : '#FFFFFF')};
   padding: 12px 18px;
   border-radius: 12px;
   background: ${({ dull }) =>
-    dull ? 'rgba(255, 255, 255, 0.06)' : 'linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)'};
-  border: 1px solid ${({ dull }) => (dull ? 'rgba(255, 255, 255, 0.12)' : 'transparent')};
+    dull ? '#F1F5F9' : 'linear-gradient(135deg, #4F46E5 0%, #0284C7 100%)'};
+  border: 1px solid ${({ dull }) => (dull ? 'rgba(15, 23, 42, 0.12)' : 'transparent')};
   cursor: pointer;
   text-decoration: none;
   transition: all 0.2s ease;

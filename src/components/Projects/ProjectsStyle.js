@@ -53,8 +53,9 @@ export const ToggleButtonGroup = styled.div`
   justify-content: center;
   gap: 8px;
   padding: 6px;
-  background: rgba(15, 23, 42, 0.75);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
   border-radius: 14px;
   margin: 20px 0 28px;
 `;
@@ -65,18 +66,18 @@ export const ToggleButton = styled.button`
   border: none;
   cursor: pointer;
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
   transition: all 0.2s ease;
   color: ${({ active, theme }) => (active ? '#FFFFFF' : theme.text_secondary)};
   background: ${({ active }) =>
-    active ? 'linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)' : 'transparent'};
+    active ? 'linear-gradient(135deg, #4F46E5 0%, #0284C7 100%)' : 'transparent'};
   box-shadow: ${({ active }) =>
-    active ? '0 4px 16px rgba(124, 58, 237, 0.35)' : 'none'};
+    active ? '0 4px 14px rgba(79, 70, 229, 0.28)' : 'none'};
 
   &:hover {
-    color: #FFFFFF;
+    color: ${({ active, theme }) => (active ? '#FFFFFF' : theme.primary)};
     background: ${({ active }) =>
-      active ? 'linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)' : 'rgba(255, 255, 255, 0.06)'};
+      active ? 'linear-gradient(135deg, #4F46E5 0%, #0284C7 100%)' : 'rgba(79, 70, 229, 0.07)'};
   }
 `;
 

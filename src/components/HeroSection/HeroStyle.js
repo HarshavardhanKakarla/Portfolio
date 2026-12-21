@@ -22,17 +22,6 @@ const floatSlow = keyframes`
   }
 `;
 
-const pulseGlow = keyframes`
-  0%, 100% {
-    box-shadow: 0 0 8px #10B981;
-    transform: scale(1);
-  }
-  50% {
-    box-shadow: 0 0 16px #34D399;
-    transform: scale(1.18);
-  }
-`;
-
 const gradientShift = keyframes`
   0% {
     background-position: 0% 50%;
@@ -47,11 +36,11 @@ const gradientShift = keyframes`
 
 const auraPulse = keyframes`
   0%, 100% {
-    opacity: 0.55;
+    opacity: 0.45;
     transform: scale(0.98);
   }
   50% {
-    opacity: 0.85;
+    opacity: 0.75;
     transform: scale(1.04);
   }
 `;
@@ -81,7 +70,7 @@ export const HeroBg = styled.div`
   overflow: hidden;
   padding: 0 30px;
   transform: translateX(-50%) translateY(-50%);
-  opacity: 0.5;
+  opacity: 0.35;
   pointer-events: none;
 
   @media (max-width: 960px) {
@@ -120,30 +109,6 @@ export const HeroLeftContainer = styled.div`
   }
 `;
 
-export const StatusPill = styled.div`
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 15px;
-  border-radius: 999px;
-  background: rgba(124, 58, 237, 0.14);
-  border: 1px solid rgba(124, 58, 237, 0.35);
-  color: #E2E8F0;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.78rem;
-  font-weight: 500;
-  margin-bottom: 20px;
-  animation: ${fadeUp} 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
-
-  span.dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #10B981;
-    animation: ${pulseGlow} 2.4s ease-in-out infinite;
-  }
-`;
-
 export const Title = styled.h1`
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
@@ -152,10 +117,10 @@ export const Title = styled.h1`
   line-height: 1.1;
   letter-spacing: -0.03em;
   margin-bottom: 14px;
-  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
 
   span.gradient {
-    background: linear-gradient(120deg, #A78BFA 0%, #38BDF8 45%, #2DD4BF 75%, #A78BFA 100%);
+    background: linear-gradient(120deg, #4F46E5 0%, #0284C7 45%, #0D9488 75%, #4F46E5 100%);
     background-size: 200% 200%;
     animation: ${gradientShift} 6s ease infinite;
     -webkit-background-clip: text;
@@ -173,7 +138,7 @@ export const TextLoop = styled.div`
   color: ${({ theme }) => theme.text_secondary};
   line-height: 1.5;
   margin-bottom: 18px;
-  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
 
   @media (max-width: 960px) {
     justify-content: center;
@@ -181,7 +146,7 @@ export const TextLoop = styled.div`
 `;
 
 export const Span = styled.span`
-  color: ${({ theme }) => theme.accent};
+  color: ${({ theme }) => theme.primary};
   font-family: 'Space Grotesk', sans-serif;
 `;
 
@@ -191,7 +156,7 @@ export const SubTitle = styled.p`
   margin-bottom: 28px;
   max-width: 580px;
   color: ${({ theme }) => theme.text_secondary};
-  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
 
   @media (max-width: 640px) {
     font-size: 0.96rem;
@@ -204,7 +169,7 @@ export const CTAGroup = styled.div`
   align-items: center;
   gap: 14px;
   margin-bottom: 28px;
-  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
 
   @media (max-width: 960px) {
     justify-content: center;
@@ -225,8 +190,8 @@ export const ResumeButton = styled.a`
   cursor: pointer;
   font-size: 0.98rem;
   font-weight: 600;
-  background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%);
-  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.38);
+  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+  box-shadow: 0 10px 26px rgba(79, 70, 229, 0.28);
   transition: all 0.25s ease;
 
   &::before {
@@ -236,13 +201,13 @@ export const ResumeButton = styled.a`
     left: -100%;
     width: 60%;
     height: 100%;
-    background: linear-gradient(115deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+    background: linear-gradient(115deg, transparent, rgba(255, 255, 255, 0.26), transparent);
     transition: left 0.55s ease;
   }
 
   &:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 38px rgba(6, 182, 212, 0.45);
+    box-shadow: 0 14px 32px rgba(79, 70, 229, 0.38);
     &::before {
       left: 140%;
     }
@@ -260,16 +225,17 @@ export const SecondaryButton = styled.a`
   border-radius: 12px;
   cursor: pointer;
   font-size: 0.98rem;
-  font-weight: 500;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(8px);
+  font-weight: 600;
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
   transition: all 0.25s ease;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.09);
-    border-color: rgba(56, 189, 248, 0.5);
+    border-color: rgba(79, 70, 229, 0.45);
+    color: ${({ theme }) => theme.primary};
     transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.1);
   }
 `;
 
@@ -277,7 +243,7 @@ export const SocialMediaIcons = styled.div`
   display: flex;
   align-items: center;
   gap: 12px;
-  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+  animation: ${fadeUp} 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
 `;
 
 export const SocialMediaIcon = styled.a`
@@ -287,16 +253,18 @@ export const SocialMediaIcon = styled.a`
   width: 42px;
   height: 42px;
   border-radius: 11px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.1);
   color: ${({ theme }) => theme.text_secondary};
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   transition: all 0.22s ease;
 
   &:hover {
     color: #FFFFFF;
-    background: rgba(124, 58, 237, 0.24);
-    border-color: rgba(124, 58, 237, 0.55);
+    background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
+    border-color: transparent;
     transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.25);
   }
 `;
 
@@ -316,23 +284,22 @@ export const HeroRightContainer = styled.div`
 
 export const ImageFrame = styled.div`
   position: relative;
-  padding: 4px;
+  padding: 5px;
   border-radius: 28px;
-  background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 50%, #F59E0B 100%);
+  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 50%, #D97706 100%);
   background-size: 200% 200%;
   animation: ${floatSlow} 6s ease-in-out infinite, ${gradientShift} 8s ease infinite;
   box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.55),
-    0 0 60px rgba(124, 58, 237, 0.28),
-    0 0 90px rgba(6, 182, 212, 0.16);
+    0 24px 54px rgba(15, 23, 42, 0.14),
+    0 0 40px rgba(79, 70, 229, 0.16);
   transition: transform 0.35s ease;
 
   &::before {
     content: '';
     position: absolute;
-    inset: -18px;
+    inset: -16px;
     border-radius: 36px;
-    background: radial-gradient(circle, rgba(124, 58, 237, 0.35) 0%, rgba(6, 182, 212, 0.2) 45%, transparent 72%);
+    background: radial-gradient(circle, rgba(79, 70, 229, 0.22) 0%, rgba(14, 165, 233, 0.16) 45%, transparent 72%);
     filter: blur(22px);
     z-index: -1;
     animation: ${auraPulse} 5s ease-in-out infinite;
@@ -357,7 +324,7 @@ export const Img = styled.img`
   object-fit: cover;
   object-position: center 15%;
   border-radius: 24px;
-  background: #0D111A;
+  background: #FFFFFF;
 
   @media (max-width: 640px) {
     width: 270px;

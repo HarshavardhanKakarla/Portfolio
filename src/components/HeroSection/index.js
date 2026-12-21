@@ -8,7 +8,6 @@ import {
   ImageFrame,
   Img,
   HeroInnerContainer,
-  StatusPill,
   TextLoop,
   Title,
   Span,
@@ -36,10 +35,6 @@ const HeroSection = () => {
         </HeroBg>
         <HeroInnerContainer>
           <HeroLeftContainer id="Left">
-            <StatusPill>
-              <span className="dot" />
-              NIT Patna &apos;27 • IISc Bengaluru &amp; IIT Kanpur Research
-            </StatusPill>
             <Title>
               Hi, I&apos;m <br />
               <span className="gradient">{Bio.name}</span>

@@ -2,10 +2,10 @@ import { Link as LinkR } from 'react-router-dom';
 import styled from 'styled-components';
 
 export const Nav = styled.header`
-  background: rgba(7, 9, 15, 0.78);
+  background: rgba(250, 249, 246, 0.84);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
   height: 72px;
   display: flex;
   align-items: center;
@@ -41,12 +41,12 @@ export const LogoBadge = styled.div`
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%);
+  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
   display: flex;
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  box-shadow: 0 0 20px rgba(124, 58, 237, 0.35);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
 `;
 
 export const Span = styled.span`
@@ -56,7 +56,7 @@ export const Span = styled.span`
   letter-spacing: -0.02em;
   color: ${({ theme }) => theme.text_primary};
   span {
-    color: ${({ theme }) => theme.accent};
+    color: ${({ theme }) => theme.primary};
   }
 `;
 
@@ -89,7 +89,7 @@ export const NavLink = styled.a`
     bottom: -2px;
     width: 0%;
     height: 2px;
-    background: linear-gradient(90deg, #7C3AED, #06B6D4);
+    background: linear-gradient(90deg, #4F46E5, #0284C7);
     border-radius: 2px;
     transition: width 0.25s ease;
   }
@@ -103,27 +103,27 @@ export const NavLink = styled.a`
 `;
 
 export const GitHubButton = styled.a`
-  border: 1px solid rgba(124, 58, 237, 0.45);
-  background: rgba(124, 58, 237, 0.12);
+  border: 1px solid rgba(79, 70, 229, 0.25);
+  background: rgba(79, 70, 229, 0.08);
   justify-content: center;
   display: flex;
   align-items: center;
   gap: 8px;
   height: 40px;
   border-radius: 999px;
-  color: ${({ theme }) => theme.text_primary};
+  color: ${({ theme }) => theme.primary};
   cursor: pointer;
   padding: 0 18px;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
   font-size: 0.875rem;
   transition: all 0.25s ease;
 
   &:hover {
-    background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%);
+    background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
     border-color: transparent;
     color: #FFFFFF;
-    box-shadow: 0 0 24px rgba(124, 58, 237, 0.4);
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.3);
     transform: translateY(-1px);
   }
 `;
@@ -160,12 +160,12 @@ export const MobileMenu = styled.div`
   right: 0;
   width: 100%;
   padding: 20px 28px 28px;
-  background: rgba(13, 17, 26, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
   transition: all 0.35s ease;
   transform: ${({ isOpen }) => (isOpen ? 'translateY(0)' : 'translateY(-16px)')};
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
   opacity: ${({ isOpen }) => (isOpen ? '1' : '0')};
   pointer-events: ${({ isOpen }) => (isOpen ? 'auto' : 'none')};
   z-index: 49;
@@ -180,6 +180,6 @@ export const MobileLink = styled.a`
   text-decoration: none;
   padding: 4px 0;
   &:hover {
-    color: ${({ theme }) => theme.accent};
+    color: ${({ theme }) => theme.primary};
   }
 `;

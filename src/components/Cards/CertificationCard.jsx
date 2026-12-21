@@ -2,9 +2,10 @@ import React from 'react'
 import styled from 'styled-components'
 
 const Card = styled.div`
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.05);
   border-radius: 18px;
   overflow: hidden;
   padding: 18px;
@@ -17,8 +18,8 @@ const Card = styled.div`
 
   &:hover {
     transform: translateY(-6px);
-    border-color: rgba(124, 58, 237, 0.5);
-    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45), 0 0 28px rgba(124, 58, 237, 0.14);
+    border-color: rgba(79, 70, 229, 0.38);
+    box-shadow: 0 20px 44px rgba(79, 70, 229, 0.12);
   }
 `;
 
@@ -55,9 +56,9 @@ const Tag = styled.span`
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   font-weight: 500;
-  color: #38BDF8;
-  background: rgba(56, 189, 248, 0.12);
-  border: 1px solid rgba(56, 189, 248, 0.24);
+  color: #0369A1;
+  background: rgba(2, 132, 199, 0.08);
+  border: 1px solid rgba(2, 132, 199, 0.2);
   padding: 3px 9px;
   border-radius: 6px;
 `;

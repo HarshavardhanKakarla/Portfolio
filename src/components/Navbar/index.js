@@ -22,9 +22,9 @@ const ScrollProgressBar = styled.div`
   position: absolute;
   bottom: 0;
   left: 0;
-  height: 2px;
-  background: linear-gradient(90deg, #7C3AED 0%, #06B6D4 60%, #2DD4BF 100%);
-  box-shadow: 0 0 10px rgba(6, 182, 212, 0.55);
+  height: 2.5px;
+  background: linear-gradient(90deg, #4F46E5 0%, #0284C7 60%, #0D9488 100%);
+  box-shadow: 0 0 8px rgba(79, 70, 229, 0.35);
   transition: width 0.08s linear;
   pointer-events: none;
 `;

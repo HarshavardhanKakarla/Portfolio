@@ -1,6 +1,5 @@
 import { ThemeProvider } from "styled-components";
-import { useState } from "react";
-import { darkTheme, lightTheme } from './utils/Themes.js'
+import { lightTheme } from './utils/Themes.js'
 import Navbar from "./components/Navbar";
 import './App.css';
 import { BrowserRouter as Router } from 'react-router-dom';
@@ -15,14 +14,16 @@ import ProjectDetails from "./components/ProjectDetails";
 import CertificationDetails from "./components/CertificationDetails";
 import styled from "styled-components";
 import Certifications from "./components/Certifications/index.js";
+import { useState } from "react";
 
 const Body = styled.div`
   background-color: ${({ theme }) => theme.bg};
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(124, 58, 237, 0.14), transparent),
-    radial-gradient(ellipse 60% 40% at 85% 30%, rgba(6, 182, 212, 0.08), transparent),
-    radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 32px 32px;
+    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(79, 70, 229, 0.08), transparent),
+    radial-gradient(ellipse 65% 45% at 90% 25%, rgba(14, 165, 233, 0.08), transparent),
+    radial-gradient(ellipse 50% 40% at 50% 90%, rgba(217, 119, 6, 0.04), transparent),
+    radial-gradient(rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 30px 30px;
   width: 100%;
   overflow-x: hidden;
   position: relative;
@@ -31,20 +32,19 @@ const Body = styled.div`
 const SectionBand = styled.div`
   background: linear-gradient(
     180deg,
-    rgba(124, 58, 237, 0.04) 0%,
-    rgba(6, 182, 212, 0.03) 50%,
-    rgba(7, 9, 15, 0) 100%
+    rgba(241, 245, 249, 0.72) 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(250, 249, 246, 0) 100%
   );
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
   width: 100%;
 `
 
 function App() {
-  const [darkMode] = useState(true);
   const [openModal, setOpenModal] = useState({ state: false, project: null, certificate: null });
 
   return (
-    <ThemeProvider theme={darkMode ? darkTheme : lightTheme}>
+    <ThemeProvider theme={lightTheme}>
       <Router>
         <Navbar />
         <Body>

@@ -8,15 +8,16 @@ const Card = styled.div`
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 
   &:hover {
     transform: translateY(-4px);
-    border-color: rgba(124, 58, 237, 0.45);
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    border-color: rgba(79, 70, 229, 0.35);
+    box-shadow: 0 16px 36px rgba(79, 70, 229, 0.1);
   }
 `;
 
@@ -74,9 +75,9 @@ const GradeBadge = styled.span`
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.76rem;
   font-weight: 600;
-  color: #34D399;
-  background: rgba(16, 185, 129, 0.12);
-  border: 1px solid rgba(16, 185, 129, 0.28);
+  color: #047857;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.25);
   padding: 2px 9px;
   border-radius: 6px;
 `;

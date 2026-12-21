@@ -76,9 +76,10 @@ const ContactForm = styled.form`
   width: 100%;
   display: flex;
   flex-direction: column;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   padding: 28px;
   border-radius: 18px;
   gap: 14px;
@@ -93,8 +94,8 @@ const ContactTitle = styled.h3`
 `;
 
 const ContactInput = styled.input`
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: #F8FAFC;
+  border: 1px solid rgba(15, 23, 42, 0.1);
   outline: none;
   font-size: 0.95rem;
   color: ${({ theme }) => theme.text_primary};
@@ -103,14 +104,14 @@ const ContactInput = styled.input`
   transition: border-color 0.2s ease, background-color 0.2s ease;
 
   &:focus {
-    border-color: ${({ theme }) => theme.accent};
-    background-color: rgba(255, 255, 255, 0.05);
+    border-color: ${({ theme }) => theme.primary};
+    background-color: #FFFFFF;
   }
 `;
 
 const ContactInputMessage = styled.textarea`
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: #F8FAFC;
+  border: 1px solid rgba(15, 23, 42, 0.1);
   outline: none;
   font-size: 0.95rem;
   color: ${({ theme }) => theme.text_primary};
@@ -120,15 +121,15 @@ const ContactInputMessage = styled.textarea`
   transition: border-color 0.2s ease, background-color 0.2s ease;
 
   &:focus {
-    border-color: ${({ theme }) => theme.accent};
-    background-color: rgba(255, 255, 255, 0.05);
+    border-color: ${({ theme }) => theme.primary};
+    background-color: #FFFFFF;
   }
 `;
 
 const ContactButton = styled.button`
   width: 100%;
   text-align: center;
-  background: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%);
+  background: linear-gradient(135deg, #4F46E5 0%, #0284C7 100%);
   padding: 14px 18px;
   margin-top: 4px;
   border-radius: 12px;
@@ -137,12 +138,12 @@ const ContactButton = styled.button`
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 10px 26px rgba(124, 58, 237, 0.3);
+  box-shadow: 0 10px 26px rgba(79, 70, 229, 0.25);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 
   &:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 32px rgba(124, 58, 237, 0.45);
+    box-shadow: 0 14px 32px rgba(79, 70, 229, 0.35);
   }
 `;
 
@@ -151,7 +152,8 @@ const MapContainer = styled.div`
   display: flex;
   border-radius: 18px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   min-height: 360px;
 
   iframe {
@@ -159,7 +161,6 @@ const MapContainer = styled.div`
     height: 100%;
     min-height: 360px;
     border: none;
-    filter: invert(90%) hue-rotate(180deg) contrast(95%);
   }
 `;
 

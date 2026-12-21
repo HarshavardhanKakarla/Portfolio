@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useState, useMemo } from 'react'
 import {
   Container,
   Wrapper,
@@ -6,12 +6,12 @@ import {
   Title,
   Desc,
   CardContainer,
+  AnimatedCardSlot,
   ToggleButtonGroup,
   ToggleButton,
 } from './ProjectsStyle'
 import ProjectCard from '../Cards/ProjectCards'
 import { projects } from '../../data/constants'
-import Reveal from '../../utils/Reveal'
 
 const CATEGORIES = [
   { key: 'all', label: 'All Projects' },
@@ -24,9 +24,19 @@ const CATEGORIES = [
 const Projects = ({ openModal, setOpenModal }) => {
   const [toggle, setToggle] = useState('all');
 
-  const filteredProjects = toggle === 'all'
-    ? projects
-    : projects.filter((item) => item.category === toggle);
+  const counts = useMemo(() => {
+    const map = { all: projects.length };
+    projects.forEach((p) => {
+      const cat = p.category || 'others';
+      map[cat] = (map[cat] || 0) + 1;
+    });
+    return map;
+  }, []);
+
+  const filteredProjects = useMemo(() => {
+    if (toggle === 'all') return projects;
+    return projects.filter((item) => item.category === toggle);
+  }, [toggle]);
 
   return (
     <Container id="projects">
@@ -36,26 +46,33 @@ const Projects = ({ openModal, setOpenModal }) => {
         <Desc>
           From autonomous ROS 2 robotics and production RAG systems to full-stack web &amp; mobile platforms.
         </Desc>
-        <ToggleButtonGroup>
+        <ToggleButtonGroup role="tablist" aria-label="Project categories">
           {CATEGORIES.map((cat) => (
             <ToggleButton
               key={cat.key}
+              type="button"
+              role="tab"
+              aria-selected={toggle === cat.key}
               active={toggle === cat.key}
               onClick={() => setToggle(cat.key)}
             >
               {cat.label}
+              <span className="count">{counts[cat.key] || 0}</span>
             </ToggleButton>
           ))}
         </ToggleButtonGroup>
         <CardContainer>
           {filteredProjects.map((project, idx) => (
-            <Reveal key={project.id ?? idx} delay={(idx % 3) * 80} fullWidth fullHeight>
+            <AnimatedCardSlot
+              key={`${toggle}-${project.title}-${idx}`}
+              delay={Math.min(idx, 8) * 45}
+            >
               <ProjectCard
                 project={project}
                 openModal={openModal}
                 setOpenModal={setOpenModal}
               />
-            </Reveal>
+            </AnimatedCardSlot>
           ))}
         </CardContainer>
       </Wrapper>

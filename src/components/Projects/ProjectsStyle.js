@@ -1,4 +1,15 @@
-import styled from 'styled-components';
+import styled, { keyframes } from 'styled-components';
+
+const filterIn = keyframes`
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+`;
 
 export const Container = styled.section`
   display: flex;
@@ -8,6 +19,10 @@ export const Container = styled.section`
   z-index: 1;
   align-items: center;
   padding: 64px 24px 96px;
+
+  @media (max-width: 640px) {
+    padding: 48px 16px 72px;
+  }
 `;
 
 export const Wrapper = styled.div`
@@ -58,10 +73,14 @@ export const ToggleButtonGroup = styled.div`
   box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
   border-radius: 14px;
   margin: 20px 0 28px;
+  max-width: 100%;
 `;
 
 export const ToggleButton = styled.button`
-  padding: 9px 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
   border-radius: 10px;
   border: none;
   cursor: pointer;
@@ -74,10 +93,25 @@ export const ToggleButton = styled.button`
   box-shadow: ${({ active }) =>
     active ? '0 4px 14px rgba(37, 99, 235, 0.28)' : 'none'};
 
+  span.count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: ${({ active }) =>
+      active ? 'rgba(255, 255, 255, 0.22)' : 'rgba(37, 99, 235, 0.1)'};
+    color: ${({ active }) => (active ? '#FFFFFF' : '#1D4ED8')};
+  }
+
   &:hover {
     color: ${({ active, theme }) => (active ? '#FFFFFF' : theme.primary)};
     background: ${({ active }) =>
       active ? 'linear-gradient(135deg, #2563EB 0%, #0D9488 100%)' : 'rgba(37, 99, 235, 0.08)'};
+  }
+
+  @media (max-width: 640px) {
+    padding: 8px 12px;
+    font-size: 0.8rem;
   }
 `;
 
@@ -87,11 +121,26 @@ export const Divider = styled.div`
 
 export const CardContainer = styled.div`
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-  gap: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+`;
 
-  @media (max-width: 480px) {
-    grid-template-columns: 1fr;
+export const AnimatedCardSlot = styled.div`
+  flex: 1 1 330px;
+  max-width: 380px;
+  min-width: 0;
+  display: flex;
+  animation: ${filterIn} 0.42s cubic-bezier(0.22, 1, 0.36, 1) ${({ delay }) => delay}ms both;
+
+  @media (max-width: 720px) {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
   }
 `;
